@@ -63,3 +63,4 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [FT-003](features/FT-003-custom-training/README.md) | Train on our own objects | 7 | Planned | FT-001 | `ft/FT-003-custom-training` |
 | [FT-004](features/FT-004-robot-microphone/README.md) | Hear through the robot's microphone | 8 | Planned | HW-012, FIX-003, SW-005 | `ft/FT-004-robot-microphone` |
 | [FT-005](features/FT-005-sight-and-sound/README.md) | Combine sight and sound | 9 | Planned | FT-002, FT-004 | `ft/FT-005-sight-and-sound` |
+| [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Always-on brain on Linux server | 8 | Idea | SW-005, FT-004 | `ft/FT-006-always-on-brain-on-linux` |

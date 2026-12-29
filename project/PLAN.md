@@ -19,7 +19,7 @@ start early. Item details are in the [tracker](TRACKER.md).
 | 5. Safety and reliability | Safe enough for the AI to drive | FIX-001 to FIX-006, HW-011 |
 | 6. Original AI brain | Rocky talks, sees and moves, unchanged | HW-014, SW-005, HW-013 |
 | 7. Local detection and training | Rocky sees continuously and learns our objects | FT-001 to FT-003 |
-| 8. Onboard microphone | Rocky hears from the robot itself | HW-012, FT-004 |
+| 8. Onboard microphone and server | Rocky hears from the robot itself, then moves to an always-on server | HW-012, FT-004, FT-006 |
 | 9. Sight and sound together | Spoken requests about what he sees | FT-005 |
 | 10. Later upgrades | See the ideas below | none yet |
 
@@ -96,13 +96,14 @@ Until FIX-001 is done, the power switch is the real emergency stop.
 
 **Gate:** Rocky follows a person safely, and any trained model beats the standard one on photos it never saw.
 
-## Phase 8: onboard microphone
+## Phase 8: onboard microphone and server
 
 1. Record servo noise on the robot, then choose the mounting spot.
 2. Send the sound to the PC, protected and with a mute.
 3. Tune the wake word for a walking robot.
+4. If DEC-007 is approved, move the brain to the Linux server.
 
-**Gate:** Rocky answers with no microphone at the PC.
+**Gate:** Rocky answers with no microphone at the PC. If he moves to the server, he also starts by himself.
 
 ## Phase 9: sight and sound together
 
@@ -119,5 +120,3 @@ Ideas become items when work on them is agreed. Most come from deadpohl's
 - Cleaner cables or a custom circuit board
 - Turn toward whoever is speaking, which needs the four-mic array
 - Run the object detector on a second PC
-- Always-on Rocky: run the brain on a dedicated server, start everything at boot and recover by itself. Needs a 12 GB or larger NVIDIA card and the onboard microphone (phase 8)
-- Run the brain on Linux

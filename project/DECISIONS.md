@@ -17,9 +17,9 @@ To change a decision, add a new one that says which it replaces.
 | DEC-004 | Do safety fixes (phase 5) after the baseline test and before the AI drives | The software emergency stop does not end a move in progress |
 | DEC-005 | Start detection with YOLOX-S | Free license, 80 everyday objects, runs in software the brain already uses |
 | DEC-006 | Start with a small USB microphone | No wiring, and it can be tested on a PC first |
+| DEC-007 | Start on the 16 GB PC, then move the brain to the Linux server (FT-006) once the robot has its own microphone | The PC has a microphone, speakers and Windows for the first tests. The server can stay on and leaves the PC free |
 
 ## Open
 
 - What should Rocky detect first: people, pets or particular objects?
 - Should Rocky's voice come from the robot or the PC?
-- Should the brain later move to a dedicated always-on server? If so, that replaces DEC-002.

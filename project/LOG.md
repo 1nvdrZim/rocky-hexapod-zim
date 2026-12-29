@@ -25,6 +25,8 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [FT-004](features/FT-004-robot-microphone/README.md) | 1nvdrZim | Asked for a microphone on board the robot. |
 | 2026-12-29 | [FT-004](features/FT-004-robot-microphone/README.md) | Claude | Wrote the design from how the brain handles sound today. The targets are proposals. |
 | 2026-12-29 | [FT-005](features/FT-005-sight-and-sound/README.md) | Claude | Created the item from the repo guides and code. |
+| 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Created the item. |
+| 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Checked which Windows-only parts need changing and that Linux builds exist. No code changed. |
 | 2026-12-29 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-003](hardware/HW-003-battery-and-charging/README.md) | Claude | Created the item from the repo guides and code. |
@@ -42,6 +44,7 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | Claude | Worked out the memory budget from the code: about 10 GB for the brain. Not measured yet. |
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | 1nvdrZim | Asked whether Rocky can run on its own from a dedicated GPU in a server. |
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | Claude | Checked the code: a dedicated Windows server with a 12 GB card fits the original setup. It still needs auto-start, and a mic on the robot. Added as a later idea. Not tested. |
+| 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | 1nvdrZim | Confirmed the server has a 12 GB card and runs Linux. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Asked for a low-cost build list with purchase links, and set the shop preferences. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Made the build list with quantities, prices, links and backups. Most prices still need checking at order time. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked for the workflow: IDs, a branch per feature, a folder per piece of hardware, and a record of all work by people and AI. |
