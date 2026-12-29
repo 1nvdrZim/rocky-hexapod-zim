@@ -14,6 +14,9 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [FIX-005](fixes/FIX-005-firmware-timeout/README.md) | Claude | Found during the repo review. |
 | 2026-12-29 | [FIX-006](fixes/FIX-006-body-pose-default/README.md) | Claude | Found during the repo review. |
 | 2026-12-29 | [FIX-007](fixes/FIX-007-guides-use-this-fork/README.md) | Claude | Found during the repo review. |
+| 2026-12-29 | [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Claude | Created the item. |
+| 2026-12-29 | [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Claude | Failed once with test files running in parallel, then passed 3 of 3 alone. Forcing the overlap records two gestures. The test comes from the original project. |
+| 2026-12-29 | [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Claude | Failed again in a parallel run, same test and same cause. Until it is fixed, run `tests/test_rocky_brain.py` by itself. |
 | 2026-12-29 | [FT-001](features/FT-001-object-detection/README.md) | 1nvdrZim | Asked for local AI detection using the robot's camera. |
 | 2026-12-29 | [FT-001](features/FT-001-object-detection/README.md) | Claude | Wrote the first design and chose a starting model. The targets are proposals, not measurements. |
 | 2026-12-29 | [FT-002](features/FT-002-see-and-follow/README.md) | Claude | Created the item from the repo guides and code. |
@@ -37,11 +40,15 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [HW-013](hardware/HW-013-speaker/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | 1nvdrZim | Chose the 16 GB laptop, as long as it stays usable while Rocky runs. |
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | Claude | Worked out the memory budget from the code: about 10 GB for the brain. Not measured yet. |
+| 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | 1nvdrZim | Asked whether Rocky can run on its own from a dedicated GPU in a server. |
+| 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | Claude | Checked the code: a dedicated Windows server with a 12 GB card fits the original setup. It still needs auto-start, and a mic on the robot. Added as a later idea. Not tested. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Asked for a low-cost build list with purchase links, and set the shop preferences. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Made the build list with quantities, prices, links and backups. Most prices still need checking at order time. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked for the workflow: IDs, a branch per feature, a folder per piece of hardware, and a record of all work by people and AI. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Reviewed the whole repo and its tests. No code changed. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Built the tracker, the plan and the first items. |
+| 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Approved pushing `beginning` and merging it into `main`. |
+| 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Pushed `beginning` and merged it into `main`. |
 | 2026-12-29 | [SW-001](software/SW-001-esp32-firmware/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [SW-002](software/SW-002-raspberry-pi-setup/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [SW-003](software/SW-003-calibration/README.md) | Claude | Created the item from the repo guides and code. |

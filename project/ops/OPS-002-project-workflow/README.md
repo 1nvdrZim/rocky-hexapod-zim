@@ -18,7 +18,7 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 - [ ] Write the plan, workflow and tracker
 - [ ] Create the first items
 - [ ] Owner reviews the plan and phase order
-- [ ] Merge the planning branch into `main`
+- [x] Merge the planning branch into `main`
 
 ## Done when
 
@@ -32,3 +32,5 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-29 | 1nvdrZim | Asked for the workflow: IDs, a branch per feature, a folder per piece of hardware, and a record of all work by people and AI. |
 | 2026-12-29 | Claude | Reviewed the whole repo and its tests. No code changed. |
 | 2026-12-29 | Claude | Built the tracker, the plan and the first items. |
+| 2026-12-29 | 1nvdrZim | Approved pushing `beginning` and merging it into `main`. |
+| 2026-12-29 | Claude | Pushed `beginning` and merged it into `main`. |

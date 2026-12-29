@@ -52,6 +52,7 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [FIX-005](fixes/FIX-005-firmware-timeout/README.md) | Relax or hold safely if the Pi stops | 5 | Planned | - | `fix/FIX-005-firmware-timeout` |
 | [FIX-006](fixes/FIX-006-body-pose-default/README.md) | Fix the body pose helper | 5 | Planned | - | `fix/FIX-006-body-pose-default` |
 | [FIX-007](fixes/FIX-007-guides-use-this-fork/README.md) | Point setup guides at this fork | 3 | Planned | - | `fix/FIX-007-guides-use-this-fork` |
+| [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Pointing test fails now and then | 5 | Planned | - | `fix/FIX-008-pointing-test-fails-now-and` |
 
 ## New features (FT)
 

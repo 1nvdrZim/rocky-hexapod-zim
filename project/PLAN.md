@@ -119,4 +119,5 @@ Ideas become items when work on them is agreed. Most come from deadpohl's
 - Cleaner cables or a custom circuit board
 - Turn toward whoever is speaking, which needs the four-mic array
 - Run the object detector on a second PC
+- Always-on Rocky: run the brain on a dedicated server, start everything at boot and recover by itself. Needs a 12 GB or larger NVIDIA card and the onboard microphone (phase 8)
 - Run the brain on Linux

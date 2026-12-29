@@ -22,3 +22,4 @@ To change a decision, add a new one that says which it replaces.
 
 - What should Rocky detect first: people, pets or particular objects?
 - Should Rocky's voice come from the robot or the PC?
+- Should the brain later move to a dedicated always-on server? If so, that replaces DEC-002.
