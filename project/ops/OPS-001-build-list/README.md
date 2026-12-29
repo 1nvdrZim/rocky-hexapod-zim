@@ -1,0 +1,34 @@
+---
+id: OPS-001
+title: Build list and first order
+phase: 1
+status: Active
+branch: -
+needs: -
+---
+
+# OPS-001: Build list and first order
+
+*Part of a build of Rocky. Original creator: deadpohl, original repo: <https://github.com/deadpohl/rocky-hexapod>*
+
+Choose, buy and check in every part. Prices, links and order status stay in the private build list spreadsheet, not in this public repo.
+
+## Steps
+
+- [ ] Approve the build list
+- [ ] Order the test-leg batch: 4 servos, 1 pack of horns, bearings, screws, glue
+- [ ] Test one leg (HW-001 and HW-002) before ordering the rest of the servos
+- [ ] Order the remaining servos and horns
+- [ ] Order power, controller, Pi, eye and camera parts
+- [ ] Check every delivery against the item's Parts table on the day it arrives
+
+## Done when
+
+- [ ] Every required part has arrived and matches its Parts table
+
+## Log
+
+| Date | Who | What |
+| --- | --- | --- |
+| 2026-12-29 | 1nvdrZim | Asked for a low-cost build list with purchase links, and set the shop preferences. |
+| 2026-12-29 | Claude | Made the build list with quantities, prices, links and backups. Most prices still need checking at order time. |

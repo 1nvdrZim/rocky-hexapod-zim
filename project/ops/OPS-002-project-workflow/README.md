@@ -1,0 +1,34 @@
+---
+id: OPS-002
+title: Project workflow and tracking
+phase: 0
+status: Testing
+branch: -
+needs: -
+---
+
+# OPS-002: Project workflow and tracking
+
+*Part of a build of Rocky. Original creator: deadpohl, original repo: <https://github.com/deadpohl/rocky-hexapod>*
+
+One ID per piece of work, one folder per piece of hardware, one branch per feature, and a log of who did what.
+
+## Steps
+
+- [ ] Write the plan, workflow and tracker
+- [ ] Create the first items
+- [ ] Owner reviews the plan and phase order
+- [ ] Merge the planning branch into `main`
+
+## Done when
+
+- [ ] `python project/track.py check` passes
+- [ ] The owner has approved the workflow
+
+## Log
+
+| Date | Who | What |
+| --- | --- | --- |
+| 2026-12-29 | 1nvdrZim | Asked for the workflow: IDs, a branch per feature, a folder per piece of hardware, and a record of all work by people and AI. |
+| 2026-12-29 | Claude | Reviewed the whole repo and its tests. No code changed. |
+| 2026-12-29 | Claude | Built the tracker, the plan and the first items. |
