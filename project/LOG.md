@@ -17,6 +17,7 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Claude | Created the item. |
 | 2026-12-29 | [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Claude | Failed once with test files running in parallel, then passed 3 of 3 alone. Forcing the overlap records two gestures. The test comes from the original project. |
 | 2026-12-29 | [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Claude | Failed again in a parallel run, same test and same cause. Until it is fixed, run `tests/test_rocky_brain.py` by itself. |
+| 2026-12-29 | [FIX-009](fixes/FIX-009-update-the-brain-s-package/README.md) | Claude | Created the item. |
 | 2026-12-29 | [FT-001](features/FT-001-object-detection/README.md) | 1nvdrZim | Asked for local AI detection using the robot's camera. |
 | 2026-12-29 | [FT-001](features/FT-001-object-detection/README.md) | Claude | Wrote the first design and chose a starting model. The targets are proposals, not measurements. |
 | 2026-12-29 | [FT-002](features/FT-002-see-and-follow/README.md) | Claude | Created the item from the repo guides and code. |
@@ -40,6 +41,7 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [FT-009](features/FT-009-control-center/README.md) | Claude | Created the item. |
 | 2026-12-29 | [FT-009](features/FT-009-control-center/README.md) | 1nvdrZim | Asked for full control over how autonomous Rocky is: physical switches, remote switches and software settings. |
 | 2026-12-29 | [FT-009](features/FT-009-control-center/README.md) | Claude | Checked the existing controls and planned the levels, switches and rules. No code written. |
+| 2026-12-29 | [FT-009](features/FT-009-control-center/README.md) | 1nvdrZim | Chose Manual as the power-on state. |
 | 2026-12-29 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-003](hardware/HW-003-battery-and-charging/README.md) | Claude | Created the item from the repo guides and code. |
@@ -66,6 +68,8 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Claude | Created the item. |
 | 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | 1nvdrZim | Asked for the cheapest dedicated PC that could stay always on. |
 | 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Claude | Compared options and listed what the PC must have. Nothing bought. |
+| 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | 1nvdrZim | Ruled out the gaming desktop: power-hungry, hot and loud. Asked for the cheapest small, quiet PC that can stay on. |
+| 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Claude | Wrote minimum specs and picked a low-profile 12 GB card. Fit is from maker specs and owner reports, not tested. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Asked for a low-cost build list with purchase links, and set the shop preferences. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Made the build list with quantities, prices, links and backups. Most prices still need checking at order time. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Added the distance sensor, battery sensor, control switches and brain PC options to the build list. |
@@ -81,3 +85,8 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [SW-003](software/SW-003-calibration/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [SW-004](software/SW-004-baseline-test/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [SW-005](software/SW-005-ai-brain-install/README.md) | Claude | Found the PyTorch mismatch by checking PyTorch's release table and build settings. Not tested on a PC. |
+| 2026-12-29 | [SW-005](software/SW-005-ai-brain-install/README.md) | 1nvdrZim | Asked for steps to set up and train on the 16 GB laptop and pass the result to the next PC. |
+| 2026-12-29 | [SW-005](software/SW-005-ai-brain-install/README.md) | Claude | Wrote the laptop trial. Package versions resolve for Windows on paper; not run on a PC. |
+| 2026-12-29 | [SW-005](software/SW-005-ai-brain-install/README.md) | Claude | Tested the guide's text-handling PowerShell commands in PowerShell 7 on Linux, with a stand-in for Ollama. The installs themselves were not run. |
+| 2026-12-29 | [SW-006](software/SW-006-move-the-brain-to-the/README.md) | Claude | Created the item. |
+| 2026-12-29 | [SW-006](software/SW-006-move-the-brain-to-the/README.md) | Claude | Listed what moves to the new PC and what is made again, from the code. |

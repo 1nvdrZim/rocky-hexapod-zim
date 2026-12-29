@@ -11,8 +11,8 @@ public repo; they are in the private build list.
 | --- | --- | --- | --- |
 | Does the robot walk? | The author built one that does | Our build, with some cheaper parts | Test leg in phase 1 |
 | Do the parts fit our printer? | Every part was sliced for a 256 mm bed | Fit of our servos and bearings | Test leg in phase 1 |
-| Does the AI run on our PC? | A 16 GB card has enough memory on paper | PyTorch version for this card, speed, speech | **Can be tested now**, with a webcam and no robot (SW-005) |
-| Can Rocky stay on all day? | The current server can't run him | A PC with a 12 GB card | Choose one (HW-019) |
+| Does the AI run on our PC? | A 16 GB card has enough memory on paper | PyTorch version for this card, speed, speech | **Can be tested now**: [laptop trial](software/SW-005-ai-brain-install/LAPTOP-TRIAL.md) |
+| Can Rocky stay on all day? | The current server can't run him | A small PC with a 12 GB card | Specs are in HW-019. Buy after the laptop trial |
 | Can the owner limit him? | The code has manual and autonomous only | Levels, switches and page | Planned in FT-009, HW-018 |
 | Can he sleep and find his hub? | Nothing exists yet | Marker detection while walking | Phases 5 and 10. Not needed for a working robot |
 

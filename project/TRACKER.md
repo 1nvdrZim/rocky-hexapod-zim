@@ -45,6 +45,7 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [SW-003](software/SW-003-calibration/README.md) | Center the servos and calibrate | 3 | Planned | HW-002, SW-001, SW-002 | - |
 | [SW-004](software/SW-004-baseline-test/README.md) | Test the robot software as is | 4 | Planned | SW-003, HW-009 | - |
 | [SW-005](software/SW-005-ai-brain-install/README.md) | Install the original AI brain | 6 | Planned | HW-014 | - |
+| [SW-006](software/SW-006-move-the-brain-to-the/README.md) | Move the brain to the always-on PC | 8 | Planned | SW-005, HW-019 | - |
 
 ## Fixes (FIX)
 
@@ -58,6 +59,7 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [FIX-006](fixes/FIX-006-body-pose-default/README.md) | Fix the body pose helper | 5 | Planned | - | `fix/FIX-006-body-pose-default` |
 | [FIX-007](fixes/FIX-007-guides-use-this-fork/README.md) | Point setup guides at this fork | 3 | Planned | - | `fix/FIX-007-guides-use-this-fork` |
 | [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Pointing test fails now and then | 5 | Planned | - | `fix/FIX-008-pointing-test-fails-now-and` |
+| [FIX-009](fixes/FIX-009-update-the-brain-s-package/README.md) | Update the brain's package versions | 6 | Planned | SW-005 | `fix/FIX-009-update-the-brain-s-package` |
 
 ## New features (FT)
 

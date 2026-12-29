@@ -11,6 +11,8 @@ To change a decision, add a new one that says which it replaces.
 | DEC-003 | 2026-12-29 | Every feature has an ID and its own branch, and every piece of hardware has a folder | To track all work by people and AI agents | 1nvdrZim |
 | DEC-011 | 2026-12-29 | The owner controls how autonomous Rocky is, with physical switches, remote controls and software settings (FT-009, HW-018). Replaces DEC-009 | Full control and flexibility. Going home by himself is one of the switches | 1nvdrZim |
 | DEC-012 | 2026-12-29 | Stay in phase 0. A phase starts only when the owner says so | Everything must be planned first, and the owner sure of the budget, time and result | 1nvdrZim |
+| DEC-013 | 2026-12-29 | Rocky always powers on in Manual | The owner decides when he may do more | 1nvdrZim |
+| DEC-014 | 2026-12-29 | Set up, teach and train on the 16 GB laptop, then move the result to a small, quiet, always-on PC (HW-019, SW-006) | The gaming desktop is power-hungry, hot and loud | 1nvdrZim |
 
 ## Proposed, waiting for approval
 
@@ -28,5 +30,4 @@ To change a decision, add a new one that says which it replaces.
 
 - What should Rocky detect first: people, pets or particular objects?
 - Should Rocky's voice come from the robot or the PC?
-- Which PC should run an always-on Rocky (HW-019)? Can the owner's desktop take a 12 GB card?
-- Which autonomy level should Rocky use at power-on? Manual is suggested.
+- When to buy the always-on PC (HW-019). Not before the laptop trial.

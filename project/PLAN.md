@@ -17,9 +17,9 @@ start early. Item details are in the [tracker](TRACKER.md).
 | 3. Software and calibration | Original software installed, legs calibrated | SW-001 to SW-003, HW-009, FIX-007 |
 | 4. Test as is | A recorded baseline of the unchanged robot | SW-004 |
 | 5. Safety and reliability | Safe enough for the AI to drive | FIX-001 to FIX-006, HW-011, HW-015, HW-018, FT-007, FT-009 |
-| 6. Original AI brain | Rocky talks, sees and moves, unchanged | HW-014, SW-005, HW-013, HW-019 |
+| 6. Original AI brain | Rocky talks, sees and moves, unchanged | HW-014, SW-005, HW-013, HW-019, FIX-009 |
 | 7. Local detection and training | Rocky sees continuously and learns our objects | FT-001 to FT-003 |
-| 8. Onboard microphone | Rocky hears from the robot itself | HW-012, FT-004 |
+| 8. Onboard microphone | Rocky hears from the robot itself, and his brain moves to the always-on PC | HW-012, FT-004, SW-006 |
 | 9. Sight and sound together | Spoken requests about what he sees | FT-005 |
 | 10. Going home to charge | Rocky walks to his hub and sleeps there | HW-016, HW-017, FT-008 |
 | 11. Later upgrades | See the ideas below | FT-006 |
