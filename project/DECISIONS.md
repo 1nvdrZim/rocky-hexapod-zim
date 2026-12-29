@@ -23,3 +23,4 @@ To change a decision, add a new one that says which it replaces.
 
 - What should Rocky detect first: people, pets or particular objects?
 - Should Rocky's voice come from the robot or the PC?
+- Should the AI run on the server only, replacing DEC-002 and DEC-007? Wait for the server audit (FT-006). If yes, the robot's microphone and speaker are needed before phase 6.

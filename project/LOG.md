@@ -27,6 +27,8 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [FT-005](features/FT-005-sight-and-sound/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Created the item. |
 | 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Checked which Windows-only parts need changing and that Linux builds exist. No code changed. |
+| 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | 1nvdrZim | Said other services use the server's card, and asked for a file an AI agent on the server can follow to check a server-only setup. |
+| 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Wrote SERVER-AUDIT.md. The script was tested in a Linux container with a simulated graphics card, not on the server. |
 | 2026-12-29 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-003](hardware/HW-003-battery-and-charging/README.md) | Claude | Created the item from the repo guides and code. |

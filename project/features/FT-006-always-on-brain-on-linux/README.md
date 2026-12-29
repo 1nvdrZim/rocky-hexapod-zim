@@ -15,7 +15,7 @@ Moves Rocky's brain from the Windows PC to a dedicated Linux server with a 12 GB
 
 ## Steps
 
-- [ ] Check free graphics memory on the server with its usual services running: about 10 GB is needed
+- [ ] Run the server audit and review its verdict. At least 10,120 MiB of graphics memory must be free at the busiest moment
 - [ ] Install the pinned versions and record what works
 - [ ] Use the right model server file name on Linux (`brain/llm.py` and `brain/preflight.py` look for `llama-server.exe`)
 - [ ] Read free memory on Linux in `brain/preflight.py`
@@ -36,6 +36,8 @@ Moves Rocky's brain from the Windows PC to a dedicated Linux server with a 12 GB
 
 Checked on Linux without a GPU: PyTorch 2.6.0 with CUDA 12.4 and every other pinned package offer Linux builds for Python 3.13. The llama.cpp project has a Linux CUDA build, and Ollama is the fallback. Nothing has been run on the server yet.
 
+Other services already use the server's card. Run [SERVER-AUDIT.md](SERVER-AUDIT.md) with an AI agent on the server first: it checks everything and writes a report. Keep that report out of this public repo.
+
 About 2 GB of graphics memory would be left, so object detection should start on the processor.
 
 ## Log
@@ -44,3 +46,5 @@ About 2 GB of graphics memory would be left, so object detection should start on
 | --- | --- | --- |
 | 2026-12-29 | Claude | Created the item. |
 | 2026-12-29 | Claude | Checked which Windows-only parts need changing and that Linux builds exist. No code changed. |
+| 2026-12-29 | 1nvdrZim | Said other services use the server's card, and asked for a file an AI agent on the server can follow to check a server-only setup. |
+| 2026-12-29 | Claude | Wrote SERVER-AUDIT.md. The script was tested in a Linux container with a simulated graphics card, not on the server. |
