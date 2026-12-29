@@ -29,6 +29,14 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Checked which Windows-only parts need changing and that Linux builds exist. No code changed. |
 | 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | 1nvdrZim | Said other services use the server's card, and asked for a file an AI agent on the server can follow to check a server-only setup. |
 | 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Wrote SERVER-AUDIT.md. The script was tested in a Linux container with a simulated graphics card, not on the server. |
+| 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | 1nvdrZim | Ran the audit on the server and brought back the report. |
+| 2026-12-29 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Claude | Reviewed the report: no-go for the full brain, because the card has 6 GB in total. The audit wrongly assumed 12 GB. Marked as blocked. |
+| 2026-12-29 | [FT-007](features/FT-007-sleep-and-low-battery/README.md) | Claude | Created the item. |
+| 2026-12-29 | [FT-007](features/FT-007-sleep-and-low-battery/README.md) | 1nvdrZim | Asked for Rocky to be switched on and off at will, and to go to sleep by himself. |
+| 2026-12-29 | [FT-007](features/FT-007-sleep-and-low-battery/README.md) | Claude | Checked the code: no battery sensing or sleep mode exists yet. Wrote the first plan. |
+| 2026-12-29 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | Claude | Created the item. |
+| 2026-12-29 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | 1nvdrZim | Asked for Rocky to find his charging hub by himself. He lives indoors, mostly on one floor. |
+| 2026-12-29 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | Claude | Checked the code: no docking or marker detection exists yet. Wrote the first plan. |
 | 2026-12-29 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-003](hardware/HW-003-battery-and-charging/README.md) | Claude | Created the item from the repo guides and code. |
@@ -47,6 +55,10 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | 1nvdrZim | Asked whether Rocky can run on its own from a dedicated GPU in a server. |
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | Claude | Checked the code: a dedicated Windows server with a 12 GB card fits the original setup. It still needs auto-start, and a mic on the robot. Added as a later idea. Not tested. |
 | 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | 1nvdrZim | Confirmed the server has a 12 GB card and runs Linux. |
+| 2026-12-29 | [HW-014](hardware/HW-014-ai-computer/README.md) | Claude | The server's card has 6 GB, not 12, so the 16 GB PC stays the brain's home. |
+| 2026-12-29 | [HW-015](hardware/HW-015-battery-sensor/README.md) | Claude | Created the item. |
+| 2026-12-29 | [HW-016](hardware/HW-016-one-battery-for-everything/README.md) | Claude | Created the item. |
+| 2026-12-29 | [HW-017](hardware/HW-017-charging-hub/README.md) | Claude | Created the item. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Asked for a low-cost build list with purchase links, and set the shop preferences. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Made the build list with quantities, prices, links and backups. Most prices still need checking at order time. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked for the workflow: IDs, a branch per feature, a folder per piece of hardware, and a record of all work by people and AI. |

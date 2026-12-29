@@ -45,3 +45,4 @@ A 16 GB card should leave about 6 GB while Rocky runs. Everyday use should fit, 
 | 2026-12-29 | 1nvdrZim | Asked whether Rocky can run on its own from a dedicated GPU in a server. |
 | 2026-12-29 | Claude | Checked the code: a dedicated Windows server with a 12 GB card fits the original setup. It still needs auto-start, and a mic on the robot. Added as a later idea. Not tested. |
 | 2026-12-29 | 1nvdrZim | Confirmed the server has a 12 GB card and runs Linux. |
+| 2026-12-29 | Claude | The server's card has 6 GB, not 12, so the 16 GB PC stays the brain's home. |

@@ -17,10 +17,13 @@ To change a decision, add a new one that says which it replaces.
 | DEC-004 | Do safety fixes (phase 5) after the baseline test and before the AI drives | The software emergency stop does not end a move in progress |
 | DEC-005 | Start detection with YOLOX-S | Free license, 80 everyday objects, runs in software the brain already uses |
 | DEC-006 | Start with a small USB microphone | No wiring, and it can be tested on a PC first |
-| DEC-007 | Start on the 16 GB PC, then move the brain to the Linux server (FT-006) once the robot has its own microphone | The PC has a microphone, speakers and Windows for the first tests. The server can stay on and leaves the PC free |
+| DEC-007 | Withdrawn: move the brain to the Linux server | The audit found a 6 GB card, and the brain needs about 10 GB free |
+| DEC-008 | Sleep, low battery and going home run on the robot, never in the AI | They must work when the brain PC is off or out of reach |
+| DEC-009 | A person still hands control to the AI. One exception: a "go home" mode the owner can switch on or off, limited to slow walking to the hub, with a time limit, the distance sensor working, and every stop button active | Lets Rocky save himself without giving the AI free movement |
+| DEC-010 | Hand charging first. Automatic charging only after a battery safety review | The planned LiPo must not charge unattended |
 
 ## Open
 
 - What should Rocky detect first: people, pets or particular objects?
 - Should Rocky's voice come from the robot or the PC?
-- Should the AI run on the server only, replacing DEC-002 and DEC-007? Wait for the server audit (FT-006). If yes, the robot's microphone and speaker are needed before phase 6.
+- Is always-on Rocky worth a 12 GB or larger card in another PC (FT-006)?
