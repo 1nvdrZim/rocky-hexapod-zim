@@ -16,8 +16,8 @@ start early. Item details are in the [tracker](TRACKER.md).
 | 2. Hardware and electronics | Body assembled, wired and safe to power | HW-002 to HW-008 |
 | 3. Software and calibration | Original software installed, legs calibrated | SW-001 to SW-003, HW-009, FIX-007 |
 | 4. Test as is | A recorded baseline of the unchanged robot | SW-004 |
-| 5. Safety and reliability | Safe enough for the AI to drive | FIX-001 to FIX-006, HW-011, HW-015, FT-007 |
-| 6. Original AI brain | Rocky talks, sees and moves, unchanged | HW-014, SW-005, HW-013 |
+| 5. Safety and reliability | Safe enough for the AI to drive | FIX-001 to FIX-006, HW-011, HW-015, HW-018, FT-007, FT-009 |
+| 6. Original AI brain | Rocky talks, sees and moves, unchanged | HW-014, SW-005, HW-013, HW-019 |
 | 7. Local detection and training | Rocky sees continuously and learns our objects | FT-001 to FT-003 |
 | 8. Onboard microphone | Rocky hears from the robot itself | HW-012, FT-004 |
 | 9. Sight and sound together | Spoken requests about what he sees | FT-005 |
@@ -28,8 +28,9 @@ start early. Item details are in the [tracker](TRACKER.md).
 
 - Review this plan, the build list and the workflow.
 - Record the open decisions in [DECISIONS.md](DECISIONS.md).
+- Work through the [readiness check](READINESS.md).
 
-**Gate:** the owner approves the plan and the build list, and this branch is merged into `main`.
+**Gate:** the owner is sure about the budget, the time and that it will work, and says to start phase 1. Nobody else opens a phase.
 
 ## Phase 1: purchasing and printing
 
@@ -78,9 +79,10 @@ Until FIX-001 is done, the power switch is the real emergency stop.
 2. Protect the control link and handle a lost Pi (FIX-003 and FIX-005).
 3. Add the distance sensor (HW-011).
 4. Measure the battery, then add sleep and low-battery behavior (HW-015, FT-007).
-5. Repeat the phase 4 tests.
+5. Add the autonomy levels, control page and switches (FT-009, HW-018).
+6. Repeat the phase 4 tests.
 
-**Gate:** stop works during every move, strangers on the wifi can't control the robot, and it stops for a box when the AI walks it. On low battery it lies down safely with no AI or wifi.
+**Gate:** stop works during every move, strangers on the wifi can't control the robot, and it stops for a box when the AI walks it. On low battery it lies down safely with no AI or wifi. Every autonomy level and switch does what it says.
 
 ## Phase 6: original AI brain
 

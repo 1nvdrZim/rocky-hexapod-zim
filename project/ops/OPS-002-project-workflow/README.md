@@ -34,3 +34,5 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-29 | Claude | Built the tracker, the plan and the first items. |
 | 2026-12-29 | 1nvdrZim | Approved pushing `beginning` and merging it into `main`. |
 | 2026-12-29 | Claude | Pushed `beginning` and merged it into `main`. |
+| 2026-12-29 | 1nvdrZim | Happy with the plan so far, but stay in phase 0 until told to move on. |
+| 2026-12-29 | Claude | Added the readiness check. Print times come from slicing every part, not from the real printer. |

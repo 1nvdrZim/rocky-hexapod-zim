@@ -33,6 +33,8 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [HW-015](hardware/HW-015-battery-sensor/README.md) | Battery sensor | 5 | Planned | HW-004, HW-006, SW-004 | - |
 | [HW-016](hardware/HW-016-one-battery-for-everything/README.md) | One battery for everything | 10 | Idea | HW-004, HW-015 | - |
 | [HW-017](hardware/HW-017-charging-hub/README.md) | Charging hub | 10 | Idea | HW-015, HW-016 | - |
+| [HW-018](hardware/HW-018-control-switches/README.md) | Control switches | 5 | Planned | HW-004, HW-006, FT-009 | - |
+| [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Dedicated brain PC | 6 | Idea | - | - |
 
 ## Existing software: install and test (SW)
 
@@ -69,3 +71,4 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Always-on brain on Linux server | 11 | Blocked | SW-005, FT-004 | `ft/FT-006-always-on-brain-on-linux` |
 | [FT-007](features/FT-007-sleep-and-low-battery/README.md) | Sleep and low battery | 5 | Planned | HW-015, FIX-001, FIX-004 | `ft/FT-007-sleep-and-low-battery` |
 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | Walk to the charging hub | 10 | Planned | FT-007, HW-011, HW-017, FIX-001, FIX-003, SW-004 | `ft/FT-008-walk-to-the-charging-hub` |
+| [FT-009](features/FT-009-control-center/README.md) | Control center | 5 | Planned | FIX-001, FIX-003 | `ft/FT-009-control-center` |

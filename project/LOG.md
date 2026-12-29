@@ -37,6 +37,9 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | Claude | Created the item. |
 | 2026-12-29 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | 1nvdrZim | Asked for Rocky to find his charging hub by himself. He lives indoors, mostly on one floor. |
 | 2026-12-29 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | Claude | Checked the code: no docking or marker detection exists yet. Wrote the first plan. |
+| 2026-12-29 | [FT-009](features/FT-009-control-center/README.md) | Claude | Created the item. |
+| 2026-12-29 | [FT-009](features/FT-009-control-center/README.md) | 1nvdrZim | Asked for full control over how autonomous Rocky is: physical switches, remote switches and software settings. |
+| 2026-12-29 | [FT-009](features/FT-009-control-center/README.md) | Claude | Checked the existing controls and planned the levels, switches and rules. No code written. |
 | 2026-12-29 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [HW-003](hardware/HW-003-battery-and-charging/README.md) | Claude | Created the item from the repo guides and code. |
@@ -59,13 +62,20 @@ Everything done on the project, newest day first.
 | 2026-12-29 | [HW-015](hardware/HW-015-battery-sensor/README.md) | Claude | Created the item. |
 | 2026-12-29 | [HW-016](hardware/HW-016-one-battery-for-everything/README.md) | Claude | Created the item. |
 | 2026-12-29 | [HW-017](hardware/HW-017-charging-hub/README.md) | Claude | Created the item. |
+| 2026-12-29 | [HW-018](hardware/HW-018-control-switches/README.md) | Claude | Created the item. |
+| 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Claude | Created the item. |
+| 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | 1nvdrZim | Asked for the cheapest dedicated PC that could stay always on. |
+| 2026-12-29 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Claude | Compared options and listed what the PC must have. Nothing bought. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Asked for a low-cost build list with purchase links, and set the shop preferences. |
 | 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Made the build list with quantities, prices, links and backups. Most prices still need checking at order time. |
+| 2026-12-29 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Added the distance sensor, battery sensor, control switches and brain PC options to the build list. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked for the workflow: IDs, a branch per feature, a folder per piece of hardware, and a record of all work by people and AI. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Reviewed the whole repo and its tests. No code changed. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Built the tracker, the plan and the first items. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Approved pushing `beginning` and merging it into `main`. |
 | 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Pushed `beginning` and merged it into `main`. |
+| 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Happy with the plan so far, but stay in phase 0 until told to move on. |
+| 2026-12-29 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Added the readiness check. Print times come from slicing every part, not from the real printer. |
 | 2026-12-29 | [SW-001](software/SW-001-esp32-firmware/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [SW-002](software/SW-002-raspberry-pi-setup/README.md) | Claude | Created the item from the repo guides and code. |
 | 2026-12-29 | [SW-003](software/SW-003-calibration/README.md) | Claude | Created the item from the repo guides and code. |
