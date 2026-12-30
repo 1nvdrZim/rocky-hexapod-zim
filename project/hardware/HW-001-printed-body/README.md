@@ -49,3 +49,5 @@ The original author has not tested the 3-part base. Record print settings, mater
 | Date | Who | What |
 | --- | --- | --- |
 | 2026-12-29 | Claude | Created the item from the repo guides and code. |
+| 2026-12-30 | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
+| 2026-12-30 | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
