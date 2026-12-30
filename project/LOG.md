@@ -9,6 +9,8 @@ Everything done on the project, newest day first.
 | --- | --- | --- | --- |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
+| 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | Will check each file and its settings before printing. Asked whether the original author has a recommended config. |
+| 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Searched the original docs and code: no full print profile exists. Added starting settings, not tested. |
 | 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked to track the project in Jira, with some tickets assigned to Claude. |
 | 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Checked the options. Jira isn't connected yet, so no tickets exist. Suggested one epic per phase and one ticket per item. |
 | 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Connected Jira, named the project RockyHexapod and chose the label approach. |

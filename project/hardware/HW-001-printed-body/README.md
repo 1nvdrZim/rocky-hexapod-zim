@@ -34,6 +34,19 @@ The base, shell and six legs. Print one complete leg first, because the base is 
 6. Print the shell, screen bezel, screen plug and two clips. Print the clips lying on their side.
 7. Dry-fit the 3-part base, then glue it on a flat surface. Follow [guide 01](../../../docs/guides/robot/01-print-and-assemble.md).
 
+## Print settings
+
+The original author gives orientation, supports and tibia walls ([guide 01](../../../docs/guides/robot/01-print-and-assemble.md)), but no layer height, infill, temperature or slicer profile. These are our starting values, **not tested yet**:
+
+| Setting | Start with |
+| --- | --- |
+| Nozzle and layer | 0.4 mm nozzle, 0.2 mm layers |
+| Walls | 3. Tibia: 2, with 3 on the two arms at the top (author's tested setting) |
+| Infill | 20% gyroid |
+| Speed and temperature | The printer's standard profile for the filament |
+| Scale | 100%. Change fits in the generator, not the slicer |
+| Brim | Tibia and small parts |
+
 ## Done when
 
 - [ ] The test leg moves through its whole range with no rubbing
@@ -51,3 +64,5 @@ The original author has not tested the 3-part base. Record print settings, mater
 | 2026-12-29 | Claude | Created the item from the repo guides and code. |
 | 2026-12-30 | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
 | 2026-12-30 | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
+| 2026-12-30 | 1nvdrZim | Will check each file and its settings before printing. Asked whether the original author has a recommended config. |
+| 2026-12-30 | Claude | Searched the original docs and code: no full print profile exists. Added starting settings, not tested. |
