@@ -13,6 +13,7 @@ To change a decision, add a new one that says which it replaces.
 | DEC-012 | 2026-12-29 | Stay in phase 0. A phase starts only when the owner says so | Everything must be planned first, and the owner sure of the budget, time and result | 1nvdrZim |
 | DEC-013 | 2026-12-29 | Rocky always powers on in Manual | The owner decides when he may do more | 1nvdrZim |
 | DEC-014 | 2026-12-29 | Set up, teach and train on the 16 GB laptop, then move the result to a small, quiet, always-on PC (HW-019, SW-006) | The gaming desktop is power-hungry, hot and loud | 1nvdrZim |
+| DEC-015 | 2026-12-30 | Track status in Jira too, and give Claude work with the label `claude`. Details stay in this repo | One board for the owner. The label needs no extra app or subscription | 1nvdrZim |
 
 ## Proposed, waiting for approval
 

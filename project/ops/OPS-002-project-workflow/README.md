@@ -38,3 +38,5 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-29 | Claude | Added the readiness check. Print times come from slicing every part, not from the real printer. |
 | 2026-12-30 | 1nvdrZim | Asked to track the project in Jira, with some tickets assigned to Claude. |
 | 2026-12-30 | Claude | Checked the options. Jira isn't connected yet, so no tickets exist. Suggested one epic per phase and one ticket per item. |
+| 2026-12-30 | 1nvdrZim | Connected Jira, named the project RockyHexapod and chose the label approach. |
+| 2026-12-30 | Claude | Created 12 epics and 45 tickets in Jira, with 59 blocking links, and checked them against the items here. Added the Jira rules to the workflow. |

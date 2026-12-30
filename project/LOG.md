@@ -9,6 +9,8 @@ Everything done on the project, newest day first.
 | --- | --- | --- | --- |
 | 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked to track the project in Jira, with some tickets assigned to Claude. |
 | 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Checked the options. Jira isn't connected yet, so no tickets exist. Suggested one epic per phase and one ticket per item. |
+| 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Connected Jira, named the project RockyHexapod and chose the label approach. |
+| 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Created 12 epics and 45 tickets in Jira, with 59 blocking links, and checked them against the items here. Added the Jira rules to the workflow. |
 | 2026-12-29 | [FIX-001](fixes/FIX-001-estop-stops-moves/README.md) | Claude | Found during the repo review. |
 | 2026-12-29 | [FIX-002](fixes/FIX-002-estop-clears-standing/README.md) | Claude | Found during the repo review. |
 | 2026-12-29 | [FIX-003](fixes/FIX-003-secure-control-link/README.md) | Claude | Found during the repo review. |

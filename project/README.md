@@ -55,6 +55,29 @@ No terminal? Edit the item's `README.md` on GitHub and add a line at the end of
 its log. Or tell an AI agent what you did and ask it to log it. After a manual
 edit, someone must run `python project/track.py build` to refresh the overview pages.
 
+## Jira
+
+The same work is on the owner's private Jira board, project RockyHexapod. Jira
+is for status, comments and handing out work. Instructions, designs, decisions
+and the full log stay in this repo.
+
+- Each phase is an epic. Each item is one ticket, and its title starts with the item's ID.
+- "Is blocked by" links match the item's `needs`.
+- **To give Claude a ticket, add the label `claude`** and tell Claude to work on its Jira tickets. The label doesn't open a phase.
+- A new ticket needs only a title and what you want. Claude creates the item here and puts its ID in the ticket's title.
+- Whoever changes an item's status changes it in both places.
+- Claude posts through the owner's account, so its comments start with "Claude:".
+
+| Status here | Status in Jira |
+| --- | --- |
+| `Idea` | To Do, with the label `idea` |
+| `Planned` | To Do |
+| `Active` | In Progress |
+| `Blocked` | Its current column, with the label `blocked` |
+| `Testing` | In Review |
+| `Done` | Done |
+| `Dropped` | Done, with the label `dropped` |
+
 ## Logging rules
 
 - **Who** is the person or agent that did the work: `1nvdrZim`, `Claude`, or another agent's name.
