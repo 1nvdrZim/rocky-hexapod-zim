@@ -7,6 +7,8 @@ Everything done on the project, newest day first.
 
 | Date | Item | Who | What |
 | --- | --- | --- | --- |
+| 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked to track the project in Jira, with some tickets assigned to Claude. |
+| 2026-12-30 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Checked the options. Jira isn't connected yet, so no tickets exist. Suggested one epic per phase and one ticket per item. |
 | 2026-12-29 | [FIX-001](fixes/FIX-001-estop-stops-moves/README.md) | Claude | Found during the repo review. |
 | 2026-12-29 | [FIX-002](fixes/FIX-002-estop-clears-standing/README.md) | Claude | Found during the repo review. |
 | 2026-12-29 | [FIX-003](fixes/FIX-003-secure-control-link/README.md) | Claude | Found during the repo review. |

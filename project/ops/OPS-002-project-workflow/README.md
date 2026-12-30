@@ -36,3 +36,5 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-29 | Claude | Pushed `beginning` and merged it into `main`. |
 | 2026-12-29 | 1nvdrZim | Happy with the plan so far, but stay in phase 0 until told to move on. |
 | 2026-12-29 | Claude | Added the readiness check. Print times come from slicing every part, not from the real printer. |
+| 2026-12-30 | 1nvdrZim | Asked to track the project in Jira, with some tickets assigned to Claude. |
+| 2026-12-30 | Claude | Checked the options. Jira isn't connected yet, so no tickets exist. Suggested one epic per phase and one ticket per item. |
