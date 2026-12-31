@@ -18,6 +18,8 @@ Everything done on the project, newest day first.
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Added the buying stages to the plan and a month-by-month tab to the owner's private build list. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Will close phase 0 on 2026-12-31 at 10 pm. Phase 1 becomes testing the AI on the laptop. Asked for the phases to be adjusted to the new goals. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Reordered the phases to follow the buying plan (DEC-018) and moved items to match. Added HW-020, SW-007 and SW-008. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked for a printable flowchart of the whole plan. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Made a six-page printable map of the plan: all phases on one page, steps and checks for each, and the buying schedule. Kept out of the repo because it shows prices. |
 | 2026-12-31 | [SW-007](software/SW-007-connect-the-ai-to-rocky/README.md) | Claude | Created the item. |
 | 2026-12-31 | [SW-008](software/SW-008-let-the-ai-drive-rocky/README.md) | Claude | Created the item. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
