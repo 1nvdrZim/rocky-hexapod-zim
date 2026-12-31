@@ -7,6 +7,8 @@ Everything done on the project, newest day first.
 
 | Date | Item | Who | What |
 | --- | --- | --- | --- |
+| 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | 1nvdrZim | Reported that DS3218MG servos are hard to find in stock and asked for alternatives. |
+| 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Listed alternatives from shop listings, and checked in the code what each would change. Nothing bought or tested. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | Will check each file and its settings before printing. Asked whether the original author has a recommended config. |
