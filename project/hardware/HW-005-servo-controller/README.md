@@ -1,7 +1,7 @@
 ---
 id: HW-005
 title: Servo controller
-phase: 2
+phase: 3
 status: Planned
 branch: -
 needs: HW-004

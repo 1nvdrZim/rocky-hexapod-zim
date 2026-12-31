@@ -1,7 +1,7 @@
 ---
 id: FIX-008
 title: Pointing test fails now and then
-phase: 5
+phase: 6
 status: Planned
 branch: fix/FIX-008-pointing-test-fails-now-and
 needs: -

@@ -1,7 +1,7 @@
 ---
 id: FT-007
 title: Sleep and low battery
-phase: 5
+phase: 6
 status: Planned
 branch: ft/FT-007-sleep-and-low-battery
 needs: HW-015, FIX-001, FIX-004

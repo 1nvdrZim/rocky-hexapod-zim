@@ -1,7 +1,7 @@
 ---
 id: SW-003
 title: Center the servos and calibrate
-phase: 3
+phase: 4
 status: Planned
 branch: -
 needs: HW-002, SW-001, SW-002

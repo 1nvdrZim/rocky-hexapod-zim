@@ -1,7 +1,7 @@
 ---
 id: FIX-001
 title: Emergency stop ends moves in progress
-phase: 5
+phase: 6
 status: Planned
 branch: fix/FIX-001-estop-stops-moves
 needs: -

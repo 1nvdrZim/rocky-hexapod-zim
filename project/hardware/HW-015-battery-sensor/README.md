@@ -1,7 +1,7 @@
 ---
 id: HW-015
 title: Battery sensor
-phase: 5
+phase: 6
 status: Planned
 branch: -
 needs: HW-004, HW-006, SW-004

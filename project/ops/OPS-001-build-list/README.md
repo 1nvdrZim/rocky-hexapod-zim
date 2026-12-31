@@ -1,7 +1,7 @@
 ---
 id: OPS-001
 title: Build list and first order
-phase: 1
+phase: 2
 status: Active
 branch: -
 needs: -
@@ -16,10 +16,11 @@ Choose, buy and check in every part. Prices, links and order status stay in the 
 ## Steps
 
 - [ ] Approve the build list
-- [ ] Order the test-leg batch: 4 servos, 1 pack of horns, bearings, screws, glue
-- [ ] Test one leg (HW-001 and HW-002) before ordering the rest of the servos
-- [ ] Order the remaining servos and horns
-- [ ] Order power, controller, Pi, eye and camera parts
+- [ ] Check prices and stock again just before each order
+- [ ] Phase 2: order the Pi, eye, camera and power bank
+- [ ] Phase 3: order one leg's servos and hardware, then the electronics, then the battery and charger
+- [ ] Phase 4: order the other servos, only after the test leg works (HW-020)
+- [ ] Phase 6: order the sensors and switches
 - [ ] Check every delivery against the item's Parts table on the day it arrives
 
 ## Done when

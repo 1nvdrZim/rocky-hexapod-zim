@@ -1,7 +1,7 @@
 ---
 id: FIX-002
 title: Emergency stop clears the standing state
-phase: 5
+phase: 6
 status: Planned
 branch: fix/FIX-002-estop-clears-standing
 needs: -

@@ -1,7 +1,7 @@
 ---
 id: SW-002
 title: Set up the Raspberry Pi
-phase: 3
+phase: 2
 status: Planned
 branch: -
 needs: HW-006, HW-007, HW-008

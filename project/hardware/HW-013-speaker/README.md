@@ -1,7 +1,7 @@
 ---
 id: HW-013
 title: Speaker
-phase: 6
+phase: 7
 status: Planned
 branch: -
 needs: SW-005

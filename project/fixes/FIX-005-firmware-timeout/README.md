@@ -1,7 +1,7 @@
 ---
 id: FIX-005
 title: Relax or hold safely if the Pi stops
-phase: 5
+phase: 6
 status: Planned
 branch: fix/FIX-005-firmware-timeout
 needs: -

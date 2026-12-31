@@ -1,7 +1,7 @@
 ---
 id: HW-018
 title: Control switches
-phase: 5
+phase: 6
 status: Planned
 branch: -
 needs: HW-004, HW-006, FT-009

@@ -1,7 +1,7 @@
 ---
 id: HW-011
 title: Front distance sensor
-phase: 5
+phase: 6
 status: Planned
 branch: -
 needs: HW-006, SW-004

@@ -1,10 +1,10 @@
 ---
 id: HW-002
 title: Leg servos and joints
-phase: 2
+phase: 4
 status: Planned
 branch: -
-needs: HW-001
+needs: HW-001, HW-020
 ---
 
 # HW-002: Leg servos and joints
@@ -25,11 +25,11 @@ Eighteen servos move the six legs: a hip, knee and ankle on each.
 
 ## Instructions
 
-1. Test one leg first. The author has not yet proven this servo in the knee.
+1. Test one leg first (HW-020). The author has not yet proven this servo in the knee.
 2. Check each servo turns both ways without noise.
 3. Fit the hip servos upside down, from under the plate.
 4. Fit the bearings and M5 pivot screws.
-5. **Leave the horns loose.** They are only screwed on in phase 3, when the software holds each servo at its center (SW-003).
+5. **Leave the horns loose.** They are only screwed on during calibration, when the software holds each servo at its center (SW-003).
 6. Leave slack in the cables at every joint. Details: [guide 01](../../../docs/guides/robot/01-print-and-assemble.md).
 
 ## If the DS3218MG 180 is sold out

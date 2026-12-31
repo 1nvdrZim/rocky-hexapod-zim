@@ -1,7 +1,7 @@
 ---
 id: FT-009
 title: Control center
-phase: 5
+phase: 6
 status: Planned
 branch: ft/FT-009-control-center
 needs: FIX-001, FIX-003

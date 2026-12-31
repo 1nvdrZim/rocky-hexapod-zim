@@ -1,7 +1,7 @@
 ---
 id: HW-003
 title: Battery and charging
-phase: 2
+phase: 3
 status: Planned
 branch: -
 needs: -

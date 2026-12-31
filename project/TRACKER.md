@@ -9,57 +9,60 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 
 | ID | Item | Phase | Status | Needs | Branch |
 | --- | --- | --- | --- | --- | --- |
-| [OPS-001](ops/OPS-001-build-list/README.md) | Build list and first order | 1 | Active | - | - |
+| [OPS-001](ops/OPS-001-build-list/README.md) | Build list and first order | 2 | Active | - | - |
 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Project workflow and tracking | 0 | Testing | - | - |
 
 ## Hardware (HW)
 
 | ID | Item | Phase | Status | Needs | Branch |
 | --- | --- | --- | --- | --- | --- |
-| [HW-001](hardware/HW-001-printed-body/README.md) | Printed body | 1 | Planned | - | - |
-| [HW-002](hardware/HW-002-leg-servos/README.md) | Leg servos and joints | 2 | Planned | HW-001 | - |
-| [HW-003](hardware/HW-003-battery-and-charging/README.md) | Battery and charging | 2 | Planned | - | - |
-| [HW-004](hardware/HW-004-power-distribution/README.md) | Power distribution | 2 | Planned | HW-003, HW-010 | - |
-| [HW-005](hardware/HW-005-servo-controller/README.md) | Servo controller | 2 | Planned | HW-004 | - |
+| [HW-001](hardware/HW-001-printed-body/README.md) | Printed body | 4 | Planned | - | - |
+| [HW-002](hardware/HW-002-leg-servos/README.md) | Leg servos and joints | 4 | Planned | HW-001, HW-020 | - |
+| [HW-003](hardware/HW-003-battery-and-charging/README.md) | Battery and charging | 3 | Planned | - | - |
+| [HW-004](hardware/HW-004-power-distribution/README.md) | Power distribution | 3 | Planned | HW-003, HW-010 | - |
+| [HW-005](hardware/HW-005-servo-controller/README.md) | Servo controller | 3 | Planned | HW-004 | - |
 | [HW-006](hardware/HW-006-raspberry-pi/README.md) | Raspberry Pi and its power | 2 | Planned | - | - |
 | [HW-007](hardware/HW-007-eye-display/README.md) | Eye display | 2 | Planned | HW-006 | - |
 | [HW-008](hardware/HW-008-camera/README.md) | Camera | 2 | Planned | HW-006 | - |
-| [HW-009](hardware/HW-009-controllers/README.md) | Controllers | 3 | Planned | HW-006, SW-002 | - |
-| [HW-010](hardware/HW-010-workshop-tools/README.md) | Workshop tools | 1 | Planned | - | - |
-| [HW-011](hardware/HW-011-distance-sensor/README.md) | Front distance sensor | 5 | Planned | HW-006, SW-004 | - |
+| [HW-009](hardware/HW-009-controllers/README.md) | Controllers | 4 | Planned | HW-006, SW-002 | - |
+| [HW-010](hardware/HW-010-workshop-tools/README.md) | Workshop tools | 3 | Planned | - | - |
+| [HW-011](hardware/HW-011-distance-sensor/README.md) | Front distance sensor | 6 | Planned | HW-006, SW-004 | - |
 | [HW-012](hardware/HW-012-onboard-microphone/README.md) | Onboard microphone | 8 | Planned | HW-006, SW-005 | - |
-| [HW-013](hardware/HW-013-speaker/README.md) | Speaker | 6 | Planned | SW-005 | - |
-| [HW-014](hardware/HW-014-ai-computer/README.md) | AI computer | 6 | Planned | - | - |
-| [HW-015](hardware/HW-015-battery-sensor/README.md) | Battery sensor | 5 | Planned | HW-004, HW-006, SW-004 | - |
+| [HW-013](hardware/HW-013-speaker/README.md) | Speaker | 7 | Planned | SW-005 | - |
+| [HW-014](hardware/HW-014-ai-computer/README.md) | AI computer | 1 | Planned | - | - |
+| [HW-015](hardware/HW-015-battery-sensor/README.md) | Battery sensor | 6 | Planned | HW-004, HW-006, SW-004 | - |
 | [HW-016](hardware/HW-016-one-battery-for-everything/README.md) | One battery for everything | 10 | Idea | HW-004, HW-015 | - |
 | [HW-017](hardware/HW-017-charging-hub/README.md) | Charging hub | 10 | Idea | HW-015, HW-016 | - |
-| [HW-018](hardware/HW-018-control-switches/README.md) | Control switches | 5 | Planned | HW-004, HW-006, FT-009 | - |
-| [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Dedicated brain PC | 6 | Idea | - | - |
+| [HW-018](hardware/HW-018-control-switches/README.md) | Control switches | 6 | Planned | HW-004, HW-006, FT-009 | - |
+| [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Dedicated brain PC | 8 | Idea | - | - |
+| [HW-020](hardware/HW-020-test-leg/README.md) | Test leg | 3 | Planned | HW-005, SW-001, SW-002 | - |
 
 ## Existing software: install and test (SW)
 
 | ID | Item | Phase | Status | Needs | Branch |
 | --- | --- | --- | --- | --- | --- |
 | [SW-001](software/SW-001-esp32-firmware/README.md) | Flash the ESP32 firmware | 3 | Planned | HW-005 | - |
-| [SW-002](software/SW-002-raspberry-pi-setup/README.md) | Set up the Raspberry Pi | 3 | Planned | HW-006, HW-007, HW-008 | - |
-| [SW-003](software/SW-003-calibration/README.md) | Center the servos and calibrate | 3 | Planned | HW-002, SW-001, SW-002 | - |
-| [SW-004](software/SW-004-baseline-test/README.md) | Test the robot software as is | 4 | Planned | SW-003, HW-009 | - |
-| [SW-005](software/SW-005-ai-brain-install/README.md) | Install the original AI brain | 6 | Planned | HW-014 | - |
+| [SW-002](software/SW-002-raspberry-pi-setup/README.md) | Set up the Raspberry Pi | 2 | Planned | HW-006, HW-007, HW-008 | - |
+| [SW-003](software/SW-003-calibration/README.md) | Center the servos and calibrate | 4 | Planned | HW-002, SW-001, SW-002 | - |
+| [SW-004](software/SW-004-baseline-test/README.md) | Test the robot software as is | 5 | Planned | SW-003, HW-009 | - |
+| [SW-005](software/SW-005-ai-brain-install/README.md) | Install the original AI brain | 1 | Planned | HW-014 | - |
 | [SW-006](software/SW-006-move-the-brain-to-the/README.md) | Move the brain to the always-on PC | 8 | Planned | SW-005, HW-019 | - |
+| [SW-007](software/SW-007-connect-the-ai-to-rocky/README.md) | Connect the AI to Rocky's head | 2 | Planned | SW-005, SW-002 | - |
+| [SW-008](software/SW-008-let-the-ai-drive-rocky/README.md) | Let the AI drive Rocky | 7 | Planned | SW-007, SW-004, FIX-001, FIX-002, FIX-003, HW-011 | - |
 
 ## Fixes (FIX)
 
 | ID | Item | Phase | Status | Needs | Branch |
 | --- | --- | --- | --- | --- | --- |
-| [FIX-001](fixes/FIX-001-estop-stops-moves/README.md) | Emergency stop ends moves in progress | 5 | Planned | - | `fix/FIX-001-estop-stops-moves` |
-| [FIX-002](fixes/FIX-002-estop-clears-standing/README.md) | Emergency stop clears the standing state | 5 | Planned | - | `fix/FIX-002-estop-clears-standing` |
-| [FIX-003](fixes/FIX-003-secure-control-link/README.md) | Protect the control link | 5 | Planned | - | `fix/FIX-003-secure-control-link` |
-| [FIX-004](fixes/FIX-004-sit-down-jump/README.md) | Sit down without a jump | 5 | Planned | - | `fix/FIX-004-sit-down-jump` |
-| [FIX-005](fixes/FIX-005-firmware-timeout/README.md) | Relax or hold safely if the Pi stops | 5 | Planned | - | `fix/FIX-005-firmware-timeout` |
-| [FIX-006](fixes/FIX-006-body-pose-default/README.md) | Fix the body pose helper | 5 | Planned | - | `fix/FIX-006-body-pose-default` |
-| [FIX-007](fixes/FIX-007-guides-use-this-fork/README.md) | Point setup guides at this fork | 3 | Planned | - | `fix/FIX-007-guides-use-this-fork` |
-| [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Pointing test fails now and then | 5 | Planned | - | `fix/FIX-008-pointing-test-fails-now-and` |
-| [FIX-009](fixes/FIX-009-update-the-brain-s-package/README.md) | Update the brain's package versions | 6 | Planned | SW-005 | `fix/FIX-009-update-the-brain-s-package` |
+| [FIX-001](fixes/FIX-001-estop-stops-moves/README.md) | Emergency stop ends moves in progress | 6 | Planned | - | `fix/FIX-001-estop-stops-moves` |
+| [FIX-002](fixes/FIX-002-estop-clears-standing/README.md) | Emergency stop clears the standing state | 6 | Planned | - | `fix/FIX-002-estop-clears-standing` |
+| [FIX-003](fixes/FIX-003-secure-control-link/README.md) | Protect the control link | 6 | Planned | - | `fix/FIX-003-secure-control-link` |
+| [FIX-004](fixes/FIX-004-sit-down-jump/README.md) | Sit down without a jump | 6 | Planned | - | `fix/FIX-004-sit-down-jump` |
+| [FIX-005](fixes/FIX-005-firmware-timeout/README.md) | Relax or hold safely if the Pi stops | 6 | Planned | - | `fix/FIX-005-firmware-timeout` |
+| [FIX-006](fixes/FIX-006-body-pose-default/README.md) | Fix the body pose helper | 6 | Planned | - | `fix/FIX-006-body-pose-default` |
+| [FIX-007](fixes/FIX-007-guides-use-this-fork/README.md) | Point setup guides at this fork | 2 | Planned | - | `fix/FIX-007-guides-use-this-fork` |
+| [FIX-008](fixes/FIX-008-pointing-test-fails-now-and/README.md) | Pointing test fails now and then | 6 | Planned | - | `fix/FIX-008-pointing-test-fails-now-and` |
+| [FIX-009](fixes/FIX-009-update-the-brain-s-package/README.md) | Update the brain's package versions | 1 | Planned | SW-005 | `fix/FIX-009-update-the-brain-s-package` |
 
 ## New features (FT)
 
@@ -71,6 +74,6 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [FT-004](features/FT-004-robot-microphone/README.md) | Hear through the robot's microphone | 8 | Planned | HW-012, FIX-003, SW-005 | `ft/FT-004-robot-microphone` |
 | [FT-005](features/FT-005-sight-and-sound/README.md) | Combine sight and sound | 9 | Planned | FT-002, FT-004 | `ft/FT-005-sight-and-sound` |
 | [FT-006](features/FT-006-always-on-brain-on-linux/README.md) | Always-on brain on Linux server | 11 | Blocked | SW-005, FT-004 | `ft/FT-006-always-on-brain-on-linux` |
-| [FT-007](features/FT-007-sleep-and-low-battery/README.md) | Sleep and low battery | 5 | Planned | HW-015, FIX-001, FIX-004 | `ft/FT-007-sleep-and-low-battery` |
+| [FT-007](features/FT-007-sleep-and-low-battery/README.md) | Sleep and low battery | 6 | Planned | HW-015, FIX-001, FIX-004 | `ft/FT-007-sleep-and-low-battery` |
 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | Walk to the charging hub | 10 | Planned | FT-007, HW-011, HW-017, FIX-001, FIX-003, SW-004 | `ft/FT-008-walk-to-the-charging-hub` |
-| [FT-009](features/FT-009-control-center/README.md) | Control center | 5 | Planned | FIX-001, FIX-003 | `ft/FT-009-control-center` |
+| [FT-009](features/FT-009-control-center/README.md) | Control center | 6 | Planned | FIX-001, FIX-003 | `ft/FT-009-control-center` |

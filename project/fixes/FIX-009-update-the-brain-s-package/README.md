@@ -1,7 +1,7 @@
 ---
 id: FIX-009
 title: Update the brain's package versions
-phase: 6
+phase: 1
 status: Planned
 branch: fix/FIX-009-update-the-brain-s-package
 needs: SW-005

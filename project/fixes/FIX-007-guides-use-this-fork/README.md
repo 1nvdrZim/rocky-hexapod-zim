@@ -1,7 +1,7 @@
 ---
 id: FIX-007
 title: Point setup guides at this fork
-phase: 3
+phase: 2
 status: Planned
 branch: fix/FIX-007-guides-use-this-fork
 needs: -

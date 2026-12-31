@@ -1,7 +1,7 @@
 ---
 id: FIX-004
 title: Sit down without a jump
-phase: 5
+phase: 6
 status: Planned
 branch: fix/FIX-004-sit-down-jump
 needs: -

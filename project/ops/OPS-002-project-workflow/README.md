@@ -40,3 +40,5 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-30 | Claude | Checked the options. Jira isn't connected yet, so no tickets exist. Suggested one epic per phase and one ticket per item. |
 | 2026-12-30 | 1nvdrZim | Connected Jira, named the project RockyHexapod and chose the label approach. |
 | 2026-12-30 | Claude | Created 12 epics and 45 tickets in Jira, with 59 blocking links, and checked them against the items here. Added the Jira rules to the workflow. |
+| 2026-12-31 | 1nvdrZim | Will close phase 0 on 2026-12-31 at 10 pm. Phase 1 becomes testing the AI on the laptop. Asked for the phases to be adjusted to the new goals. |
+| 2026-12-31 | Claude | Reordered the phases to follow the buying plan (DEC-018) and moved items to match. Added HW-020, SW-007 and SW-008. |

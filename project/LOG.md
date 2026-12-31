@@ -9,12 +9,17 @@ Everything done on the project, newest day first.
 | --- | --- | --- | --- |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | 1nvdrZim | Reported that DS3218MG servos are hard to find in stock and asked for alternatives. |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Listed alternatives from shop listings, and checked in the code what each would change. Nothing bought or tested. |
+| 2026-12-31 | [HW-020](hardware/HW-020-test-leg/README.md) | Claude | Created the item. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Shared a shopping list of parts for review. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Could not open the shopping list: the shop refuses automated visits. Nothing on it has been checked yet. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Will buy parts within a monthly limit. Suggested the Pi and AI first, then servos and legs, then the smaller parts. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Agreed with starting on the Pi. Proposed five buying stages (DEC-016), with the servo power and controller bought alongside the first four servos so one leg can be tested. Waiting for approval. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Approved buying in stages (DEC-016), with a monthly limit. Buying is expected to start in February or March 2027. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Added the buying stages to the plan and a month-by-month tab to the owner's private build list. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Will close phase 0 on 2026-12-31 at 10 pm. Phase 1 becomes testing the AI on the laptop. Asked for the phases to be adjusted to the new goals. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Reordered the phases to follow the buying plan (DEC-018) and moved items to match. Added HW-020, SW-007 and SW-008. |
+| 2026-12-31 | [SW-007](software/SW-007-connect-the-ai-to-rocky/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-008](software/SW-008-let-the-ai-drive-rocky/README.md) | Claude | Created the item. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | Will check each file and its settings before printing. Asked whether the original author has a recommended config. |

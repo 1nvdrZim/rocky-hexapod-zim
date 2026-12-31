@@ -1,7 +1,7 @@
 ---
 id: HW-014
 title: AI computer
-phase: 6
+phase: 1
 status: Planned
 branch: -
 needs: -
@@ -29,7 +29,7 @@ The PC that runs Rocky's brain. The robot still walks and can be driven without 
 
 ## Done when
 
-- [ ] `Rocky.bat --check` shows no `KO`
+- [ ] The check in the [laptop trial](../../software/SW-005-ai-brain-install/LAPTOP-TRIAL.md) shows no `KO`
 - [ ] The limits for using the PC at the same time are written down here
 
 ## Notes

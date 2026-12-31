@@ -1,7 +1,7 @@
 ---
 id: HW-004
 title: Power distribution
-phase: 2
+phase: 3
 status: Planned
 branch: -
 needs: HW-003, HW-010

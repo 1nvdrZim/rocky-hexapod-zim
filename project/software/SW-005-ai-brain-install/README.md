@@ -1,7 +1,7 @@
 ---
 id: SW-005
 title: Install the original AI brain
-phase: 6
+phase: 1
 status: Planned
 branch: -
 needs: HW-014
@@ -11,18 +11,17 @@ needs: HW-014
 
 *Part of a build of Rocky. Original creator: deadpohl, original repo: <https://github.com/deadpohl/rocky-hexapod>*
 
-Run the original brain on the AI computer, first without the robot and then with it.
+Run the original brain on the AI computer, without the robot. Connecting it is SW-007, and letting it drive is SW-008.
 
 ## Steps
 
 - [ ] Follow the [laptop trial](LAPTOP-TRIAL.md): install, then run without the robot, using the PC's webcam and microphone
-- [ ] Run `Rocky.bat --check` with the robot on
-- [ ] Let Rocky drive only after phase 5 is done
+- [ ] Fill in the results table and decide whether 12 GB of graphics memory is enough
 
 ## Done when
 
 - [ ] Rocky answers to his name
-- [ ] He finds an object when asked
+- [ ] He names objects held up to the webcam
 - [ ] GPU memory and reply time are recorded here
 
 ## Notes

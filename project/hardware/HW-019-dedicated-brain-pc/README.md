@@ -1,7 +1,7 @@
 ---
 id: HW-019
 title: Dedicated brain PC
-phase: 6
+phase: 8
 status: Idea
 branch: -
 needs: -

@@ -1,7 +1,7 @@
 ---
 id: FIX-003
 title: Protect the control link
-phase: 5
+phase: 6
 status: Planned
 branch: fix/FIX-003-secure-control-link
 needs: -

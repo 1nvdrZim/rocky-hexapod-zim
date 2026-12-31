@@ -1,7 +1,7 @@
 ---
 id: SW-004
 title: Test the robot software as is
-phase: 4
+phase: 5
 status: Planned
 branch: -
 needs: SW-003, HW-009

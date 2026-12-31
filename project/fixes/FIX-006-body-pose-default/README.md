@@ -1,7 +1,7 @@
 ---
 id: FIX-006
 title: Fix the body pose helper
-phase: 5
+phase: 6
 status: Planned
 branch: fix/FIX-006-body-pose-default
 needs: -
