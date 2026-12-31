@@ -16,22 +16,24 @@ To change a decision, add a new one that says which it replaces.
 | DEC-015 | 2026-12-30 | Track status in Jira too, and give Claude work with the label `claude`. Details stay in this repo | One board for the owner. The label needs no extra app or subscription | 1nvdrZim |
 | DEC-016 | 2026-12-31 | Buy in stages, to a monthly limit: (1) free laptop trial, (2) Pi, screen and camera, (3) one complete working leg with its power and controller, (4) the other servos, (5) safety parts | The owner spends a set amount per month and wants the Pi first, then servos. Each stage can be tested before the next is bought | 1nvdrZim |
 | DEC-017 | 2026-12-31 | Close phase 0 on 2026-12-31 at 10 pm. Phase 1 is the AI on the laptop | The plan is settled, and phase 1 costs nothing | 1nvdrZim |
+| DEC-004 | 2026-12-31 | Do safety fixes (phase 6) after the baseline test and before the AI drives | The software emergency stop does not end a move in progress | 1nvdrZim |
+| DEC-005 | 2026-12-31 | Start detection with YOLOX-S | Free license, 80 everyday objects, runs in software the brain already uses | 1nvdrZim |
+| DEC-006 | 2026-12-31 | Start with a small USB microphone | No wiring, and it can be tested on a PC first | 1nvdrZim |
+| DEC-008 | 2026-12-31 | Sleep, low battery and going home run on the robot, never in the AI | They must work when the brain PC is off or out of reach | 1nvdrZim |
+| DEC-010 | 2026-12-31 | Hand charging first. Automatic charging only after a battery safety review | The planned LiPo must not charge unattended | 1nvdrZim |
+| DEC-018 | 2026-12-31 | Reorder the phases to follow the buying plan: laptop AI, head, one leg, whole robot, test, safety, then the AI drives | The owner asked for phases that match the new goals. Safety still comes before the AI drives | 1nvdrZim |
+| DEC-019 | 2026-12-31 | Play Rocky's voice from the laptop for now. Decide on a robot speaker (HW-013) in phase 7 | Costs nothing, and the choice can wait until he is walking | 1nvdrZim |
 
-## Proposed, waiting for approval
+## Withdrawn or replaced
+
+Nothing is waiting for approval.
 
 | ID | Proposal | Why |
 | --- | --- | --- |
-| DEC-004 | Do safety fixes (phase 6) after the baseline test and before the AI drives | The software emergency stop does not end a move in progress |
-| DEC-005 | Start detection with YOLOX-S | Free license, 80 everyday objects, runs in software the brain already uses |
-| DEC-006 | Start with a small USB microphone | No wiring, and it can be tested on a PC first |
 | DEC-007 | Withdrawn: move the brain to the Linux server | The audit found a 6 GB card, and the brain needs about 10 GB free |
-| DEC-008 | Sleep, low battery and going home run on the robot, never in the AI | They must work when the brain PC is off or out of reach |
 | DEC-009 | Replaced by DEC-011 | |
-| DEC-010 | Hand charging first. Automatic charging only after a battery safety review | The planned LiPo must not charge unattended |
-| DEC-018 | Reorder the phases to follow the buying plan: laptop AI, head, one leg, whole robot, test, safety, then the AI drives | The owner asked for phases that match the new goals. Safety still comes before the AI drives |
 
 ## Open
 
 - What should Rocky detect first: people, pets or particular objects?
-- Should Rocky's voice come from the robot or the PC?
 - When to buy the always-on PC (HW-019). Not before the laptop trial.

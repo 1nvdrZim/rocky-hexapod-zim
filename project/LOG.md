@@ -9,6 +9,7 @@ Everything done on the project, newest day first.
 | --- | --- | --- | --- |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | 1nvdrZim | Reported that DS3218MG servos are hard to find in stock and asked for alternatives. |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Listed alternatives from shop listings, and checked in the code what each would change. Nothing bought or tested. |
+| 2026-12-31 | [HW-013](hardware/HW-013-speaker/README.md) | 1nvdrZim | Decided: the laptop plays his voice for now, and the robot speaker is decided in phase 7 (DEC-019). |
 | 2026-12-31 | [HW-020](hardware/HW-020-test-leg/README.md) | Claude | Created the item. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Shared a shopping list of parts for review. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Could not open the shopping list: the shop refuses automated visits. Nothing on it has been checked yet. |
@@ -20,6 +21,8 @@ Everything done on the project, newest day first.
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Reordered the phases to follow the buying plan (DEC-018) and moved items to match. Added HW-020, SW-007 and SW-008. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Asked for a printable flowchart of the whole plan. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Made a six-page printable map of the plan: all phases on one page, steps and checks for each, and the buying schedule. Kept out of the repo because it shows prices. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Approved the phase order and all the other recommendations. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Recorded DEC-004, 005, 006, 008, 010, 018 and 019 as decided. Phase 0 closes at 10 pm as planned. |
 | 2026-12-31 | [SW-007](software/SW-007-connect-the-ai-to-rocky/README.md) | Claude | Created the item. |
 | 2026-12-31 | [SW-008](software/SW-008-let-the-ai-drive-rocky/README.md) | Claude | Created the item. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |

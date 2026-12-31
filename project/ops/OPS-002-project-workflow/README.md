@@ -15,15 +15,15 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 
 ## Steps
 
-- [ ] Write the plan, workflow and tracker
-- [ ] Create the first items
-- [ ] Owner reviews the plan and phase order
+- [x] Write the plan, workflow and tracker
+- [x] Create the first items
+- [x] Owner reviews the plan and phase order
 - [x] Merge the planning branch into `main`
 
 ## Done when
 
-- [ ] `python project/track.py check` passes
-- [ ] The owner has approved the workflow
+- [x] `python project/track.py check` passes
+- [x] The owner has approved the workflow
 
 ## Log
 
@@ -44,3 +44,5 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-31 | Claude | Reordered the phases to follow the buying plan (DEC-018) and moved items to match. Added HW-020, SW-007 and SW-008. |
 | 2026-12-31 | 1nvdrZim | Asked for a printable flowchart of the whole plan. |
 | 2026-12-31 | Claude | Made a six-page printable map of the plan: all phases on one page, steps and checks for each, and the buying schedule. Kept out of the repo because it shows prices. |
+| 2026-12-31 | 1nvdrZim | Approved the phase order and all the other recommendations. |
+| 2026-12-31 | Claude | Recorded DEC-004, 005, 006, 008, 010, 018 and 019 as decided. Phase 0 closes at 10 pm as planned. |

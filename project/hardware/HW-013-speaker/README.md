@@ -37,3 +37,4 @@ The author's Pi 3B+ Bluetooth crashed with a speaker and a gamepad connected tog
 | Date | Who | What |
 | --- | --- | --- |
 | 2026-12-29 | Claude | Created the item from the repo guides and code. |
+| 2026-12-31 | 1nvdrZim | Decided: the laptop plays his voice for now, and the robot speaker is decided in phase 7 (DEC-019). |
