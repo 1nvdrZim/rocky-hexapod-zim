@@ -33,3 +33,5 @@ Choose, buy and check in every part. Prices, links and order status stay in the 
 | 2026-12-29 | 1nvdrZim | Asked for a low-cost build list with purchase links, and set the shop preferences. |
 | 2026-12-29 | Claude | Made the build list with quantities, prices, links and backups. Most prices still need checking at order time. |
 | 2026-12-29 | Claude | Added the distance sensor, battery sensor, control switches and brain PC options to the build list. |
+| 2026-12-31 | 1nvdrZim | Shared a shopping list of parts for review. |
+| 2026-12-31 | Claude | Could not open the shopping list: the shop refuses automated visits. Nothing on it has been checked yet. |
