@@ -23,6 +23,7 @@ To change a decision, add a new one that says which it replaces.
 | DEC-010 | 2026-12-31 | Hand charging first. Automatic charging only after a battery safety review | The planned LiPo must not charge unattended | 1nvdrZim |
 | DEC-018 | 2026-12-31 | Reorder the phases to follow the buying plan: laptop AI, head, one leg, whole robot, test, safety, then the AI drives | The owner asked for phases that match the new goals. Safety still comes before the AI drives | 1nvdrZim |
 | DEC-019 | 2026-12-31 | Play Rocky's voice from the laptop for now. Decide on a robot speaker (HW-013) in phase 7 | Costs nothing, and the choice can wait until he is walking | 1nvdrZim |
+| DEC-020 | 2026-12-31 | Close phase 0 now rather than at 10 pm, and run phase 1 as four two-week sprints, with the AI almost ready by March 1, 2027 ([SPRINTS.md](SPRINTS.md)). Object detection moves from phase 7 to phase 1 | The AI should be waiting when the first parts arrive | 1nvdrZim |
 
 ## Withdrawn or replaced
 

@@ -8,6 +8,7 @@ isn't done.
 | Page | What it is for |
 | --- | --- |
 | [PLAN.md](PLAN.md) | Phases, order of work and gates |
+| [SPRINTS.md](SPRINTS.md) | The current phase in two-week steps |
 | [TRACKER.md](TRACKER.md) | Every item and its status (generated) |
 | [LOG.md](LOG.md) | Everything done, by whom and when (generated) |
 | [DECISIONS.md](DECISIONS.md) | What was decided and why |
@@ -62,6 +63,7 @@ is for status, comments and handing out work. Instructions, designs, decisions
 and the full log stay in this repo.
 
 - Each phase is an epic. Each item is one ticket, and its title starts with the item's ID.
+- Sprint work has a label, such as `sprint-1`, and a due date.
 - "Is blocked by" links match the item's `needs`.
 - **To give Claude a ticket, add the label `claude`** and tell Claude to work on its Jira tickets. The label doesn't open a phase.
 - A new ticket needs only a title and what you want. Claude creates the item here and puts its ID in the ticket's title.

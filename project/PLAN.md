@@ -4,23 +4,22 @@
 
 The order follows the buying plan (DEC-016, DEC-018): the AI on a laptop first,
 then Rocky's head, one leg, and the whole robot. The robot is still tested as
-designed before safety fixes and new features. **Current phase: 0, planning.**
+designed before safety fixes and new features. **Current phase: 1, AI on the laptop.**
 
 Each phase ends with a gate. The next phase starts when every line of the gate
-is true and the owner says so. Work that only needs a PC, such as FT-001, may
-start early. Parts may arrive ahead of their phase, but moving on waits for the
+is true and the owner says so. Parts may arrive ahead of their phase, but moving on waits for the
 gate. Item details are in the [tracker](TRACKER.md).
 
 | Phase | Goal | Buy | Items |
 | --- | --- | --- | --- |
 | 0. Planning | Agree the plan, parts and workflow | Nothing | OPS-002 |
-| 1. AI on the laptop | Rocky talks and sees through a webcam | Nothing | SW-005, HW-014, FIX-009 |
+| 1. AI on the laptop | Rocky talks and sees through a webcam | Nothing | SW-005, SW-009 to SW-016, HW-014, FIX-009, FT-001, FT-010 |
 | 2. Rocky's head | His own eye and camera, connected to the AI | Pi, eye, camera, power bank | OPS-001, HW-006 to HW-008, SW-002, SW-007, FIX-007 |
 | 3. One working leg | One leg moves on the bench | Four servos and hardware, electronics, battery | HW-003 to HW-005, HW-010, HW-020, SW-001 |
 | 4. The whole robot | Assembled, calibrated and standing | The other servos | HW-001, HW-002, HW-009, SW-003 |
 | 5. Test as is | A recorded baseline of the unchanged robot | Nothing | SW-004 |
 | 6. Safety and control | Safe enough for the AI to drive | Sensors and switches | FIX-001 to FIX-006, FIX-008, HW-011, HW-015, HW-018, FT-007, FT-009 |
-| 7. AI on the robot | The AI drives him, and he learns our objects | Speaker, if wanted | SW-008, FT-001 to FT-003, HW-013 |
+| 7. AI on the robot | The AI drives him, and he learns our objects | Speaker, if wanted | SW-008, FT-002, FT-003, HW-013 |
 | 8. Onboard microphone | Rocky hears from the robot itself, and his brain moves to the always-on PC | Microphone, always-on PC | HW-012, FT-004, HW-019, SW-006 |
 | 9. Sight and sound together | Spoken requests about what he sees | Nothing | FT-005 |
 | 10. Going home to charge | Rocky walks to his hub and sleeps there | Hub parts | HW-016, HW-017, FT-008 |
@@ -34,15 +33,18 @@ gate. Item details are in the [tracker](TRACKER.md).
 
 **Gate:** the owner is sure about the budget, the time and the plan, and closes the phase. Nobody else opens a phase.
 
+**Closed by the owner on 2026-12-31.**
+
 ## Phase 1: AI on the laptop
 
-1. Follow the [laptop trial](software/SW-005-ai-brain-install/LAPTOP-TRIAL.md) with the laptop's webcam and microphone.
-2. Measure graphics memory, reply time and how usable the laptop stays.
-3. Teach him facts, faces and voices.
-4. Fix the package versions that don't suit the laptop's card (FIX-009).
-5. If time allows, start object detection on the webcam (FT-001).
+Four two-week sprints, from January 4 to February 28, 2027. Details are in [SPRINTS.md](SPRINTS.md).
 
-**Gate:** Rocky answers to his name, the trial's results table is filled in, and we know whether a 12 GB card is enough.
+1. Get him talking: install, measure and choose the language model.
+2. Voice and hearing: choose his voice, tune his hearing, and teach him who is speaking.
+3. What he sees: faces, people, pets, things and colors.
+4. Make him yours: teach him things and facts, set his personality, then rehearse and save it all.
+
+**Gate:** the rehearsal (SW-016) passes, the trial's results table is filled in, and we know whether a 12 GB card is enough.
 
 ## Phase 2: Rocky's head
 
@@ -98,7 +100,7 @@ Fixes that only need code can be written and tested in simulation earlier.
 ## Phase 7: AI on the robot
 
 1. Let the original AI drive him, on the stand and then on the floor (SW-008).
-2. Add continuous detection with a ready-made model.
+2. Test the detection from phase 1 again through his own camera, while he walks.
 3. Show it on the camera page, then use it to turn, search and follow.
 4. Train on our own photos only for things the standard model misses.
 

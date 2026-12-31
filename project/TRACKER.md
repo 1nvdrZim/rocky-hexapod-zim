@@ -10,7 +10,7 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | ID | Item | Phase | Status | Needs | Branch |
 | --- | --- | --- | --- | --- | --- |
 | [OPS-001](ops/OPS-001-build-list/README.md) | Build list and first order | 2 | Active | - | - |
-| [OPS-002](ops/OPS-002-project-workflow/README.md) | Project workflow and tracking | 0 | Testing | - | - |
+| [OPS-002](ops/OPS-002-project-workflow/README.md) | Project workflow and tracking | 0 | Done | - | - |
 
 ## Hardware (HW)
 
@@ -29,7 +29,7 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [HW-011](hardware/HW-011-distance-sensor/README.md) | Front distance sensor | 6 | Planned | HW-006, SW-004 | - |
 | [HW-012](hardware/HW-012-onboard-microphone/README.md) | Onboard microphone | 8 | Planned | HW-006, SW-005 | - |
 | [HW-013](hardware/HW-013-speaker/README.md) | Speaker | 7 | Planned | SW-005 | - |
-| [HW-014](hardware/HW-014-ai-computer/README.md) | AI computer | 1 | Planned | - | - |
+| [HW-014](hardware/HW-014-ai-computer/README.md) | AI computer | 1 | Active | - | - |
 | [HW-015](hardware/HW-015-battery-sensor/README.md) | Battery sensor | 6 | Planned | HW-004, HW-006, SW-004 | - |
 | [HW-016](hardware/HW-016-one-battery-for-everything/README.md) | One battery for everything | 10 | Idea | HW-004, HW-015 | - |
 | [HW-017](hardware/HW-017-charging-hub/README.md) | Charging hub | 10 | Idea | HW-015, HW-016 | - |
@@ -45,10 +45,18 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [SW-002](software/SW-002-raspberry-pi-setup/README.md) | Set up the Raspberry Pi | 2 | Planned | HW-006, HW-007, HW-008 | - |
 | [SW-003](software/SW-003-calibration/README.md) | Center the servos and calibrate | 4 | Planned | HW-002, SW-001, SW-002 | - |
 | [SW-004](software/SW-004-baseline-test/README.md) | Test the robot software as is | 5 | Planned | SW-003, HW-009 | - |
-| [SW-005](software/SW-005-ai-brain-install/README.md) | Install the original AI brain | 1 | Planned | HW-014 | - |
+| [SW-005](software/SW-005-ai-brain-install/README.md) | Install the original AI brain | 1 | Active | HW-014 | - |
 | [SW-006](software/SW-006-move-the-brain-to-the/README.md) | Move the brain to the always-on PC | 8 | Planned | SW-005, HW-019 | - |
 | [SW-007](software/SW-007-connect-the-ai-to-rocky/README.md) | Connect the AI to Rocky's head | 2 | Planned | SW-005, SW-002 | - |
 | [SW-008](software/SW-008-let-the-ai-drive-rocky/README.md) | Let the AI drive Rocky | 7 | Planned | SW-007, SW-004, FIX-001, FIX-002, FIX-003, HW-011 | - |
+| [SW-009](software/SW-009-choose-the-language-model/README.md) | Choose the language model | 1 | Planned | SW-005 | - |
+| [SW-010](software/SW-010-choose-his-voice/README.md) | Choose his voice | 1 | Planned | SW-005 | - |
+| [SW-011](software/SW-011-tune-his-hearing/README.md) | Tune his hearing | 1 | Planned | SW-005 | - |
+| [SW-012](software/SW-012-know-who-is-speaking/README.md) | Know who is speaking | 1 | Planned | SW-011 | - |
+| [SW-013](software/SW-013-recognize-people/README.md) | Recognize people | 1 | Planned | SW-005 | - |
+| [SW-014](software/SW-014-teach-him-your-things-and/README.md) | Teach him your things and facts | 1 | Planned | SW-009 | - |
+| [SW-015](software/SW-015-set-his-personality-and-behaviors/README.md) | Set his personality and behaviors | 1 | Planned | SW-009 | - |
+| [SW-016](software/SW-016-rehearse-and-save-the-finished/README.md) | Rehearse and save the finished AI | 1 | Planned | SW-009, SW-010, SW-011, SW-012, SW-013, SW-014, SW-015, FT-001 | - |
 
 ## Fixes (FIX)
 
@@ -68,7 +76,7 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 
 | ID | Item | Phase | Status | Needs | Branch |
 | --- | --- | --- | --- | --- | --- |
-| [FT-001](features/FT-001-object-detection/README.md) | Local object detection | 7 | Planned | SW-005 | `ft/FT-001-object-detection` |
+| [FT-001](features/FT-001-object-detection/README.md) | Local object detection | 1 | Planned | SW-005 | `ft/FT-001-object-detection` |
 | [FT-002](features/FT-002-see-and-follow/README.md) | Show, find and follow objects | 7 | Planned | FT-001, FIX-001, HW-011 | `ft/FT-002-see-and-follow` |
 | [FT-003](features/FT-003-custom-training/README.md) | Train on our own objects | 7 | Planned | FT-001 | `ft/FT-003-custom-training` |
 | [FT-004](features/FT-004-robot-microphone/README.md) | Hear through the robot's microphone | 8 | Planned | HW-012, FIX-003, SW-005 | `ft/FT-004-robot-microphone` |
@@ -77,3 +85,4 @@ Every item, grouped by type. Phases are in [PLAN.md](PLAN.md).
 | [FT-007](features/FT-007-sleep-and-low-battery/README.md) | Sleep and low battery | 6 | Planned | HW-015, FIX-001, FIX-004 | `ft/FT-007-sleep-and-low-battery` |
 | [FT-008](features/FT-008-walk-to-the-charging-hub/README.md) | Walk to the charging hub | 10 | Planned | FT-007, HW-011, HW-017, FIX-001, FIX-003, SW-004 | `ft/FT-008-walk-to-the-charging-hub` |
 | [FT-009](features/FT-009-control-center/README.md) | Control center | 6 | Planned | FIX-001, FIX-003 | `ft/FT-009-control-center` |
+| [FT-010](features/FT-010-name-colors-reliably/README.md) | Name colors reliably | 1 | Planned | FT-001 | `ft/FT-010-name-colors-reliably` |

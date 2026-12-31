@@ -7,9 +7,12 @@ Everything done on the project, newest day first.
 
 | Date | Item | Who | What |
 | --- | --- | --- | --- |
+| 2026-12-31 | [FT-001](features/FT-001-object-detection/README.md) | Claude | Moved to phase 1, sprint 3. People are tested first. |
+| 2026-12-31 | [FT-010](features/FT-010-name-colors-reliably/README.md) | Claude | Created the item. |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | 1nvdrZim | Reported that DS3218MG servos are hard to find in stock and asked for alternatives. |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Listed alternatives from shop listings, and checked in the code what each would change. Nothing bought or tested. |
 | 2026-12-31 | [HW-013](hardware/HW-013-speaker/README.md) | 1nvdrZim | Decided: the laptop plays his voice for now, and the robot speaker is decided in phase 7 (DEC-019). |
+| 2026-12-31 | [HW-014](hardware/HW-014-ai-computer/README.md) | Claude | Status: Planned to Active. Measured during the laptop trial. |
 | 2026-12-31 | [HW-020](hardware/HW-020-test-leg/README.md) | Claude | Created the item. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Shared a shopping list of parts for review. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Could not open the shopping list: the shop refuses automated visits. Nothing on it has been checked yet. |
@@ -23,8 +26,20 @@ Everything done on the project, newest day first.
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Made a six-page printable map of the plan: all phases on one page, steps and checks for each, and the buying schedule. Kept out of the repo because it shows prices. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Approved the phase order and all the other recommendations. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Recorded DEC-004, 005, 006, 008, 010, 018 and 019 as decided. Phase 0 closes at 10 pm as planned. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Closed phase 0 early and asked for phase 1 in two-week sprints, with the AI almost ready by March 1. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Wrote the four sprints and added SW-009 to SW-016 and FT-010. Moved FT-001 to phase 1. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Status: Testing to Done. The owner closed phase 0. |
+| 2026-12-31 | [SW-005](software/SW-005-ai-brain-install/README.md) | Claude | Status: Planned to Active. Phase 1 is open. The first steps are ready for the laptop. |
 | 2026-12-31 | [SW-007](software/SW-007-connect-the-ai-to-rocky/README.md) | Claude | Created the item. |
 | 2026-12-31 | [SW-008](software/SW-008-let-the-ai-drive-rocky/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-009](software/SW-009-choose-the-language-model/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-010](software/SW-010-choose-his-voice/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-011](software/SW-011-tune-his-hearing/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-012](software/SW-012-know-who-is-speaking/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-013](software/SW-013-recognize-people/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-014](software/SW-014-teach-him-your-things-and/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-015](software/SW-015-set-his-personality-and-behaviors/README.md) | Claude | Created the item. |
+| 2026-12-31 | [SW-016](software/SW-016-rehearse-and-save-the-finished/README.md) | Claude | Created the item. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | Will check each file and its settings before printing. Asked whether the original author has a recommended config. |

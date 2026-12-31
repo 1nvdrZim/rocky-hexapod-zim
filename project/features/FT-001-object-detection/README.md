@@ -1,7 +1,7 @@
 ---
 id: FT-001
 title: Local object detection
-phase: 7
+phase: 1
 status: Planned
 branch: ft/FT-001-object-detection
 needs: SW-005
@@ -18,14 +18,17 @@ Finds common objects in the camera picture continuously, on the PC, with nothing
 - [ ] Add a detector module that reads the existing camera feed
 - [ ] Start with YOLOX-S from OpenCV Zoo: 80 everyday objects, Apache 2.0 license
 - [ ] Test on saved images and a webcam, with no robot
+- [ ] Show the boxes and names in a window on the laptop
+- [ ] Test people first, then pets, then everyday things
 - [ ] Compare speed on the processor and on the GPU
 - [ ] Give each result a name, position, confidence and time
 - [ ] Add an on/off switch, following `brain/features.py`
 
 ## Done when
 
+- [ ] On the webcam he finds a person in 9 of 10 tries, and 8 of 10 everyday things from its list
 - [ ] At least 5 updates a second
-- [ ] Walking and speech are not visibly slower
+- [ ] Speech is not visibly slower. Walking is checked in phase 7 (SW-008)
 - [ ] Results older than 2 seconds are never used to move
 
 ## Notes
@@ -38,3 +41,4 @@ Development can start early, because it only needs a PC and a webcam. Detection 
 | --- | --- | --- |
 | 2026-12-29 | 1nvdrZim | Asked for local AI detection using the robot's camera. |
 | 2026-12-29 | Claude | Wrote the first design and chose a starting model. The targets are proposals, not measurements. |
+| 2026-12-31 | Claude | Moved to phase 1, sprint 3. People are tested first. |

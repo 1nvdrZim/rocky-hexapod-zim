@@ -23,6 +23,7 @@ Let the original AI brain move the finished robot, unchanged.
 
 - [ ] He walks to an object when asked
 - [ ] Stop works while the AI is walking him
+- [ ] Object detection (FT-001) does not visibly slow his walking
 
 ## Notes
 

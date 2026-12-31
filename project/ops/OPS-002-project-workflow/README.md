@@ -2,7 +2,7 @@
 id: OPS-002
 title: Project workflow and tracking
 phase: 0
-status: Testing
+status: Done
 branch: -
 needs: -
 ---
@@ -46,3 +46,6 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-31 | Claude | Made a six-page printable map of the plan: all phases on one page, steps and checks for each, and the buying schedule. Kept out of the repo because it shows prices. |
 | 2026-12-31 | 1nvdrZim | Approved the phase order and all the other recommendations. |
 | 2026-12-31 | Claude | Recorded DEC-004, 005, 006, 008, 010, 018 and 019 as decided. Phase 0 closes at 10 pm as planned. |
+| 2026-12-31 | 1nvdrZim | Closed phase 0 early and asked for phase 1 in two-week sprints, with the AI almost ready by March 1. |
+| 2026-12-31 | Claude | Wrote the four sprints and added SW-009 to SW-016 and FT-010. Moved FT-001 to phase 1. |
+| 2026-12-31 | 1nvdrZim | Status: Testing to Done. The owner closed phase 0. |
