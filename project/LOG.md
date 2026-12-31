@@ -29,6 +29,7 @@ Everything done on the project, newest day first.
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Closed phase 0 early and asked for phase 1 in two-week sprints, with the AI almost ready by March 1. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Wrote the four sprints and added SW-009 to SW-016 and FT-010. Moved FT-001 to phase 1. |
 | 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | 1nvdrZim | Status: Testing to Done. The owner closed phase 0. |
+| 2026-12-31 | [OPS-002](ops/OPS-002-project-workflow/README.md) | Claude | Created the sprint tickets in Jira with sprint labels, due dates and blocking links. Added a sprint page to the printable map. |
 | 2026-12-31 | [SW-005](software/SW-005-ai-brain-install/README.md) | Claude | Status: Planned to Active. Phase 1 is open. The first steps are ready for the laptop. |
 | 2026-12-31 | [SW-007](software/SW-007-connect-the-ai-to-rocky/README.md) | Claude | Created the item. |
 | 2026-12-31 | [SW-008](software/SW-008-let-the-ai-drive-rocky/README.md) | Claude | Created the item. |

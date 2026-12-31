@@ -49,3 +49,4 @@ One ID per piece of work, one folder per piece of hardware, one branch per featu
 | 2026-12-31 | 1nvdrZim | Closed phase 0 early and asked for phase 1 in two-week sprints, with the AI almost ready by March 1. |
 | 2026-12-31 | Claude | Wrote the four sprints and added SW-009 to SW-016 and FT-010. Moved FT-001 to phase 1. |
 | 2026-12-31 | 1nvdrZim | Status: Testing to Done. The owner closed phase 0. |
+| 2026-12-31 | Claude | Created the sprint tickets in Jira with sprint labels, due dates and blocking links. Added a sprint page to the printable map. |
