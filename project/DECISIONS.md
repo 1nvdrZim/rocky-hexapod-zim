@@ -26,6 +26,7 @@ To change a decision, add a new one that says which it replaces.
 | DEC-008 | Sleep, low battery and going home run on the robot, never in the AI | They must work when the brain PC is off or out of reach |
 | DEC-009 | Replaced by DEC-011 | |
 | DEC-010 | Hand charging first. Automatic charging only after a battery safety review | The planned LiPo must not charge unattended |
+| DEC-016 | Buy in stages, to a monthly limit: (1) free laptop trial, (2) Pi, screen and camera, (3) one complete working leg with its power and controller, (4) the other servos, (5) safety parts | The owner spends a set amount per month and wants the Pi first, then servos. Each stage can be tested before the next is bought |
 
 ## Open
 

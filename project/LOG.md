@@ -11,6 +11,8 @@ Everything done on the project, newest day first.
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | Claude | Listed alternatives from shop listings, and checked in the code what each would change. Nothing bought or tested. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Shared a shopping list of parts for review. |
 | 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Could not open the shopping list: the shop refuses automated visits. Nothing on it has been checked yet. |
+| 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | 1nvdrZim | Will buy parts within a monthly limit. Suggested the Pi and AI first, then servos and legs, then the smaller parts. |
+| 2026-12-31 | [OPS-001](ops/OPS-001-build-list/README.md) | Claude | Agreed with starting on the Pi. Proposed five buying stages (DEC-016), with the servo power and controller bought alongside the first four servos so one leg can be tested. Waiting for approval. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | First two test prints both failed. Parts, material and cause not recorded yet. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
 | 2026-12-30 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | Will check each file and its settings before printing. Asked whether the original author has a recommended config. |

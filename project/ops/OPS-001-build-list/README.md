@@ -35,3 +35,5 @@ Choose, buy and check in every part. Prices, links and order status stay in the 
 | 2026-12-29 | Claude | Added the distance sensor, battery sensor, control switches and brain PC options to the build list. |
 | 2026-12-31 | 1nvdrZim | Shared a shopping list of parts for review. |
 | 2026-12-31 | Claude | Could not open the shopping list: the shop refuses automated visits. Nothing on it has been checked yet. |
+| 2026-12-31 | 1nvdrZim | Will buy parts within a monthly limit. Suggested the Pi and AI first, then servos and legs, then the smaller parts. |
+| 2026-12-31 | Claude | Agreed with starting on the Pi. Proposed five buying stages (DEC-016), with the servo power and controller bought alongside the first four servos so one leg can be tested. Waiting for approval. |
