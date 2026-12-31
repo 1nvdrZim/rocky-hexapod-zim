@@ -32,12 +32,29 @@ start early. Item details are in the [tracker](TRACKER.md).
 
 **Gate:** the owner is sure about the budget, the time and that it will work, and says to start phase 1. Nobody else opens a phase.
 
+## Buying in stages
+
+Parts are bought within a monthly limit (DEC-016), so work from phases 1 to 3
+and 6 overlaps. The numbered phases still say what must be finished before the
+whole robot moves on.
+
+| Stage | Buy | Then do |
+| --- | --- | --- |
+| 1 | Nothing | Laptop AI trial |
+| 2 | Pi, eye, camera and power bank | Set up the Pi, connect the AI, take training photos. No moving parts |
+| 3 | Four servos with their hardware, then electronics, then battery and charger | Print, wire and move one leg on the bench |
+| 4 | The other servos, only after the test leg works | Assemble the whole robot |
+| 5 | Distance sensor, battery sensor and mode switches | Phase 5 |
+
+Stage 1 costs nothing and only needs a PC, so it can start now. Buying starts
+when the owner says so (DEC-012). Phase 5 still comes before the AI drives.
+
 ## Phase 1: purchasing and printing
 
-1. Order the test-leg batch: 4 servos, a pack of horns, bearings, screws and glue.
+1. Order the test-leg batch: 4 servos, a pack of horns, bearings and screws.
 2. Print one leg and the test pieces while the parts ship.
 3. Fit the servos and bearings. Adjust and reprint if needed.
-4. Order the other servos, then the electronics.
+4. Order the electronics, then the battery. Order the other servos once the test leg moves.
 5. Print the other legs, the base and the shell.
 6. Check every delivery against its item's Parts table.
 

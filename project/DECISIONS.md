@@ -14,6 +14,7 @@ To change a decision, add a new one that says which it replaces.
 | DEC-013 | 2026-12-29 | Rocky always powers on in Manual | The owner decides when he may do more | 1nvdrZim |
 | DEC-014 | 2026-12-29 | Set up, teach and train on the 16 GB laptop, then move the result to a small, quiet, always-on PC (HW-019, SW-006) | The gaming desktop is power-hungry, hot and loud | 1nvdrZim |
 | DEC-015 | 2026-12-30 | Track status in Jira too, and give Claude work with the label `claude`. Details stay in this repo | One board for the owner. The label needs no extra app or subscription | 1nvdrZim |
+| DEC-016 | 2026-12-31 | Buy in stages, to a monthly limit: (1) free laptop trial, (2) Pi, screen and camera, (3) one complete working leg with its power and controller, (4) the other servos, (5) safety parts | The owner spends a set amount per month and wants the Pi first, then servos. Each stage can be tested before the next is bought | 1nvdrZim |
 
 ## Proposed, waiting for approval
 
@@ -26,7 +27,6 @@ To change a decision, add a new one that says which it replaces.
 | DEC-008 | Sleep, low battery and going home run on the robot, never in the AI | They must work when the brain PC is off or out of reach |
 | DEC-009 | Replaced by DEC-011 | |
 | DEC-010 | Hand charging first. Automatic charging only after a battery safety review | The planned LiPo must not charge unattended |
-| DEC-016 | Buy in stages, to a monthly limit: (1) free laptop trial, (2) Pi, screen and camera, (3) one complete working leg with its power and controller, (4) the other servos, (5) safety parts | The owner spends a set amount per month and wants the Pi first, then servos. Each stage can be tested before the next is bought |
 
 ## Open
 

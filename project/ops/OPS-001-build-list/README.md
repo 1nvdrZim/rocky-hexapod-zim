@@ -37,3 +37,5 @@ Choose, buy and check in every part. Prices, links and order status stay in the 
 | 2026-12-31 | Claude | Could not open the shopping list: the shop refuses automated visits. Nothing on it has been checked yet. |
 | 2026-12-31 | 1nvdrZim | Will buy parts within a monthly limit. Suggested the Pi and AI first, then servos and legs, then the smaller parts. |
 | 2026-12-31 | Claude | Agreed with starting on the Pi. Proposed five buying stages (DEC-016), with the servo power and controller bought alongside the first four servos so one leg can be tested. Waiting for approval. |
+| 2026-12-31 | 1nvdrZim | Approved buying in stages (DEC-016), with a monthly limit. Buying is expected to start in February or March 2027. |
+| 2026-12-31 | Claude | Added the buying stages to the plan and a month-by-month tab to the owner's private build list. |
