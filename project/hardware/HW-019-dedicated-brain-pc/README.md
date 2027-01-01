@@ -57,3 +57,5 @@ Windows runs the original brain. Linux needs the FT-006 changes. An always-on PC
 | 2026-12-29 | Claude | Compared options and listed what the PC must have. Nothing bought. |
 | 2026-12-29 | 1nvdrZim | Ruled out the gaming desktop: power-hungry, hot and loud. Asked for the cheapest small, quiet PC that can stay on. |
 | 2026-12-29 | Claude | Wrote minimum specs and picked a low-profile 12 GB card. Fit is from maker specs and owner reports, not tested. |
+| 2027-01-01 | 1nvdrZim | Asked whether a second RTX 3070 in a stripped-down gaming desktop could run the brain. The power supply is 750 W or 850 W, to be checked. |
+| 2027-01-01 | Claude | Checked the code: two 8 GB cards could work, but the language model (8.3 GB) must be split across both, and speech and the startup check only use the first card, so the code needs small changes. One 12 GB card needs no split. Not tested, nothing decided. |

@@ -9,6 +9,8 @@ Everything done on the project, newest day first.
 | --- | --- | --- | --- |
 | 2027-01-01 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | Printed base_a. The screen frame failed near the top; the rest looks usable in the photo. |
 | 2027-01-01 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Compared a photo of the failed base_a with the model. The side of the screen frame behind the ribbon notch is a leaning strip about 2.7 mm thick that stands alone until it joins the top near 90 mm. Likely cause: it was knocked or bent, so the top printed in the air. Possible repair: cut base_a at 40 mm in the slicer, print only the top, glue it on. Sliced here without supports (about 1 h), not printed. |
+| 2027-01-01 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | 1nvdrZim | Asked whether a second RTX 3070 in a stripped-down gaming desktop could run the brain. The power supply is 750 W or 850 W, to be checked. |
+| 2027-01-01 | [HW-019](hardware/HW-019-dedicated-brain-pc/README.md) | Claude | Checked the code: two 8 GB cards could work, but the language model (8.3 GB) must be split across both, and speech and the startup check only use the first card, so the code needs small changes. One 12 GB card needs no split. Not tested, nothing decided. |
 | 2026-12-31 | [FT-001](features/FT-001-object-detection/README.md) | Claude | Moved to phase 1, sprint 3. People are tested first. |
 | 2026-12-31 | [FT-010](features/FT-010-name-colors-reliably/README.md) | Claude | Created the item. |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | 1nvdrZim | Reported that DS3218MG servos are hard to find in stock and asked for alternatives. |
