@@ -66,3 +66,5 @@ The original author has not tested the 3-part base. Record print settings, mater
 | 2026-12-30 | Claude | Checked the test-piece files in a slicer. The clip window piece barely touches the bed as supplied: most of its underside sits 0.3 to 0.4 mm above it. The hip pocket needs supports. Not yet known if either is what failed. |
 | 2026-12-30 | 1nvdrZim | Will check each file and its settings before printing. Asked whether the original author has a recommended config. |
 | 2026-12-30 | Claude | Searched the original docs and code: no full print profile exists. Added starting settings, not tested. |
+| 2027-01-01 | 1nvdrZim | Printed base_a. The screen frame failed near the top; the rest looks usable in the photo. |
+| 2027-01-01 | Claude | Compared a photo of the failed base_a with the model. The side of the screen frame behind the ribbon notch is a leaning strip about 2.7 mm thick that stands alone until it joins the top near 90 mm. Likely cause: it was knocked or bent, so the top printed in the air. Possible repair: cut base_a at 40 mm in the slicer, print only the top, glue it on. Sliced here without supports (about 1 h), not printed. |

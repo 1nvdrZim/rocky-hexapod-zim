@@ -7,6 +7,8 @@ Everything done on the project, newest day first.
 
 | Date | Item | Who | What |
 | --- | --- | --- | --- |
+| 2027-01-01 | [HW-001](hardware/HW-001-printed-body/README.md) | 1nvdrZim | Printed base_a. The screen frame failed near the top; the rest looks usable in the photo. |
+| 2027-01-01 | [HW-001](hardware/HW-001-printed-body/README.md) | Claude | Compared a photo of the failed base_a with the model. The side of the screen frame behind the ribbon notch is a leaning strip about 2.7 mm thick that stands alone until it joins the top near 90 mm. Likely cause: it was knocked or bent, so the top printed in the air. Possible repair: cut base_a at 40 mm in the slicer, print only the top, glue it on. Sliced here without supports (about 1 h), not printed. |
 | 2026-12-31 | [FT-001](features/FT-001-object-detection/README.md) | Claude | Moved to phase 1, sprint 3. People are tested first. |
 | 2026-12-31 | [FT-010](features/FT-010-name-colors-reliably/README.md) | Claude | Created the item. |
 | 2026-12-31 | [HW-002](hardware/HW-002-leg-servos/README.md) | 1nvdrZim | Reported that DS3218MG servos are hard to find in stock and asked for alternatives. |
