@@ -68,3 +68,4 @@ The original author has not tested the 3-part base. Record print settings, mater
 | 2026-12-30 | Claude | Searched the original docs and code: no full print profile exists. Added starting settings, not tested. |
 | 2027-01-01 | 1nvdrZim | Printed base_a. The screen frame failed near the top; the rest looks usable in the photo. |
 | 2027-01-01 | Claude | Compared a photo of the failed base_a with the model. The side of the screen frame behind the ribbon notch is a leaning strip about 2.7 mm thick that stands alone until it joins the top near 90 mm. Likely cause: it was knocked or bent, so the top printed in the air. Possible repair: cut base_a at 40 mm in the slicer, print only the top, glue it on. Sliced here without supports (about 1 h), not printed. |
+| 2027-01-02 | 1nvdrZim | Retrying the print tonight with a support interface filament, lower temperatures and lower speed. Plans to start the laptop AI work on January 2 or 3. |
